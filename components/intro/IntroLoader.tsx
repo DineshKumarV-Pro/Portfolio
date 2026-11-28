@@ -127,9 +127,7 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
         },
       });
 
-      // --- STEP 1: Pure Black Screen ---
-      // Focused cinematic pause in pure black before sketching begins
-      masterTl.to({}, { duration: 0.45 });
+      masterTl.to({}, { duration: 0.08 });
 
       // Reveal the centered logo canvas
       masterTl.set(logoContainerRef.current, {
@@ -144,7 +142,7 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           pathRefs.current[0],
           {
             strokeDashoffset: 0,
-            duration: 1.9,
+            duration: 0.95,
             ease: 'power2.inOut',
           },
           'sketch'
@@ -157,10 +155,10 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           pathRefs.current[2],
           {
             strokeDashoffset: 0,
-            duration: 1.1,
+            duration: 0.62,
             ease: 'power2.inOut',
           },
-          'sketch+=0.35'
+          'sketch+=0.14'
         );
       }
 
@@ -169,10 +167,10 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           pathRefs.current[1],
           {
             strokeDashoffset: 0,
-            duration: 1.0,
+            duration: 0.58,
             ease: 'power2.inOut',
           },
-          'sketch+=0.6'
+          'sketch+=0.28'
         );
       }
 
@@ -181,10 +179,10 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           pathRefs.current[4],
           {
             strokeDashoffset: 0,
-            duration: 0.95,
+            duration: 0.52,
             ease: 'power2.inOut',
           },
-          'sketch+=0.85'
+          'sketch+=0.42'
         );
       }
 
@@ -193,15 +191,15 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           pathRefs.current[3],
           {
             strokeDashoffset: 0,
-            duration: 0.85,
+            duration: 0.45,
             ease: 'power2.inOut',
           },
-          'sketch+=1.05'
+          'sketch+=0.55'
         );
       }
 
       // Small pause to let drawing complete cleanly
-      masterTl.to({}, { duration: 0.1 });
+      masterTl.to({}, { duration: 0.04 });
 
       // --- STEP 3: Outline to Solid Logo Transformation ---
       if (fillPathRef.current) {
@@ -209,7 +207,7 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           fillPathRef.current,
           {
             opacity: 1,
-            duration: 0.75,
+            duration: 0.4,
             ease: 'power2.out',
           },
           'fill'
@@ -221,14 +219,13 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
         pathRefs.current.filter(Boolean),
         {
           opacity: 0,
-          duration: 0.5,
+          duration: 0.3,
           ease: 'power2.out',
         },
-        'fill+=0.2'
+        'fill+=0.1'
       );
 
-      // Hold the solid white logo proudly in center
-      masterTl.to({}, { duration: 0.55 });
+      masterTl.to({}, { duration: 0.12 });
 
       // --- STEP 4: Cinematic Logo Shrink and Position Transition ---
       masterTl.add(() => {
@@ -254,13 +251,12 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           y: deltaY,
           scale: scale,
           transformOrigin: '0 0',
-          duration: 1.3,
+          duration: 0.78,
           ease: 'power3.inOut',
         });
       }, 'shrinkAndTravel');
 
-      // Allow the 1.3s travel animation to complete
-      masterTl.to({}, { duration: 1.3 });
+      masterTl.to({}, { duration: 0.78 });
 
       // --- STEP 5: Logo Settled -> Activate & Reveal Website ---
       masterTl.add(() => {
@@ -278,7 +274,7 @@ export function IntroLoader({ onComplete, forcePlay = false }: IntroLoaderProps)
           overlayRef.current,
           {
             opacity: 0,
-            duration: 0.7,
+            duration: 0.4,
             ease: 'power2.inOut',
           },
           'reveal'

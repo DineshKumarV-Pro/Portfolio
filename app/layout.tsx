@@ -25,9 +25,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'DK — Cinematic Brand & Engineering',
-  description:
-    'Personal portfolio of Dinesh Kumar — Monochrome × Aurora design system, editorial engineering, and interactive web experiences.',
+  title: 'Dinesh Kumar V. — Driven to Create. Built to Evolve.',
+  description: 'The personal portfolio of Dinesh Kumar V.',
 };
 
 export default function RootLayout({

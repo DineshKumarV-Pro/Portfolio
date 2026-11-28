@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Header } from '@/components/Header';
 import { IntroLoader } from '@/components/intro/IntroLoader';
+import { HeroSection } from '@/components/sections/HeroSection';
 
 export default function Home() {
   const [isNavOpen, setIsNavOpen] = useState(false);
@@ -47,7 +48,7 @@ export default function Home() {
   }, [isIntroComplete, toggleNav]);
 
   return (
-    <div className="relative min-h-screen bg-void text-primary overflow-x-hidden">
+    <div className="relative min-h-svh bg-void text-primary overflow-x-hidden">
       {/* Cinematic GSAP Intro Loader (Fullscreen pure black overlay until logo settles) */}
       <IntroLoader onComplete={handleIntroComplete} />
 
@@ -58,6 +59,10 @@ export default function Home() {
         onCloseNav={closeNav}
         isIntroComplete={isIntroComplete}
       />
+
+      <main>
+        <HeroSection isReady={isIntroComplete} />
+      </main>
     </div>
   );
 }
