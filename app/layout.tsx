@@ -27,6 +27,9 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Dinesh Kumar V. — Driven to Create. Built to Evolve.',
   description: 'The personal portfolio of Dinesh Kumar V.',
+  verification: {
+    google: 'ETP11TUx7wORhv8Rf774Eap7vhSn9SZsha8dE4euCfI',
+  },
 };
 
 export default function RootLayout({

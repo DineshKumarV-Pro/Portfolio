@@ -1,9 +1,9 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Header } from '@/components/Header';
 import { IntroLoader } from '@/components/intro/IntroLoader';
-import { HeroSection } from '@/components/sections/HeroSection';
+import { HeroSection } from '@/components/sections';
 
 export default function Home() {
   const [isNavOpen, setIsNavOpen] = useState(false);
@@ -48,7 +48,7 @@ export default function Home() {
   }, [isIntroComplete, toggleNav]);
 
   return (
-    <div className="relative min-h-svh bg-void text-primary overflow-x-hidden">
+    <div className="relative min-h-screen bg-void text-primary overflow-x-hidden">
       {/* Cinematic GSAP Intro Loader (Fullscreen pure black overlay until logo settles) */}
       <IntroLoader onComplete={handleIntroComplete} />
 
@@ -60,7 +60,12 @@ export default function Home() {
         isIntroComplete={isIntroComplete}
       />
 
-      <main>
+      {/* Main Website Area — Full-bleed Hero & subsequent sections */}
+      <main
+        className={`relative min-h-screen transition-opacity duration-500 ease-out ${
+          isIntroComplete ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+        }`}
+      >
         <HeroSection isReady={isIntroComplete} />
       </main>
     </div>
