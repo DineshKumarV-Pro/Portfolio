@@ -271,10 +271,10 @@ export function EditorialDotHero() {
             className="mt-7 flex flex-wrap items-center gap-3"
           >
             <LiquidButton href="#work" variant="dark" className="sm:px-[26px]">
-              Explore My Work
+              Explore Work
             </LiquidButton>
             <InteractiveHoverButton href="#about" className="sm:px-[26px]">
-              Get to Know Me
+              Know More
             </InteractiveHoverButton>
           </motion.div>
         </div>

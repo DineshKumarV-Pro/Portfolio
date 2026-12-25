@@ -593,6 +593,7 @@ export function OpenAIHeader() {
         {/* Mobile Full-Screen Drawer (clip-path wipe matching OpenAI) */}
         <div
           aria-hidden={!isMobileOpen}
+          inert={!isMobileOpen}
           className={cn(
             "fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-none bg-black transition-[clip-path] duration-300 ease-[cubic-bezier(0.33,1,0.68,1)] lg:hidden",
             isMobileOpen
