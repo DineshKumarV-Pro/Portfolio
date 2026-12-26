@@ -19,8 +19,6 @@ import {
   type NavMenuItem,
 } from "@/data/navigation";
 import { BrandMark } from "./BrandMark";
-import { LiquidButton } from "@/components/ui/liquid-button";
-import { InteractiveHoverButton } from "@/components/ui/interactive-hover-button";
 
 const HEADER_EASE = [0.22, 1, 0.36, 1] as const;
 const DRAWER_CLIP_EASE = [0.33, 1, 0.68, 1] as const;
@@ -336,43 +334,39 @@ export function OpenAIHeader() {
               </AnimatePresence>
             </div>
 
-            {/* Secondary Pill CTA (Magic UI Interactive Hover Button) */}
-            <InteractiveHoverButton
+            {/* Secondary Pill CTA (mirrors OpenAI "Talk to us") */}
+            <Link
               href="#contact"
               onClick={() => closeAllOverlays()}
-              className="h-9 px-5 text-[14px]"
+              className="flex h-9 items-center justify-center whitespace-nowrap rounded-[40px] bg-white/[0.12] px-5 text-[14px] font-medium leading-none text-white transition-colors duration-200 ease-linear hover:bg-white/[0.2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               Contact
-            </InteractiveHoverButton>
+            </Link>
 
-            {/* Primary Pill CTA (VengeanceUI Liquid Button) */}
-            <LiquidButton
+            {/* Primary White Pill CTA (mirrors OpenAI "Try ChatGPT ↗") */}
+            <Link
               href="#resume"
-              variant="dark"
-              size="sm"
               onClick={() => closeAllOverlays()}
-              className="h-9 gap-1 px-5 text-[14px]"
+              className="flex h-9 items-center justify-center gap-1 whitespace-nowrap rounded-[40px] bg-white px-5 text-[14px] font-medium leading-none text-black transition-colors duration-200 ease-linear hover:bg-white/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <span>Resume</span>
               <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} />
-            </LiquidButton>
+            </Link>
           </div>
 
           {/* Mobile & Tablet Controls (< 1024px) */}
           <div className="ml-auto flex items-center gap-1.5 lg:hidden">
-            <LiquidButton
+            <Link
               href="#resume"
-              variant="dark"
-              size="sm"
               onClick={() => {
                 setIsMobileOpen(false);
                 setMobileSubmenuId(null);
               }}
-              className="hidden h-8 gap-1 px-4 text-[13px] sm:inline-flex"
+              className="hidden h-8 items-center justify-center gap-1 whitespace-nowrap rounded-[40px] bg-white px-4 text-[13px] font-medium leading-none text-black transition-colors hover:bg-white/85 sm:inline-flex"
             >
               <span>Resume</span>
               <ArrowUpRight className="h-3 w-3" strokeWidth={2} />
-            </LiquidButton>
+            </Link>
 
             <button
               type="button"
@@ -593,7 +587,6 @@ export function OpenAIHeader() {
         {/* Mobile Full-Screen Drawer (clip-path wipe matching OpenAI) */}
         <div
           aria-hidden={!isMobileOpen}
-          inert={!isMobileOpen}
           className={cn(
             "fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto overscroll-none bg-black transition-[clip-path] duration-300 ease-[cubic-bezier(0.33,1,0.68,1)] lg:hidden",
             isMobileOpen
@@ -726,28 +719,27 @@ export function OpenAIHeader() {
               </div>
 
               <div className="flex flex-wrap items-center gap-2.5">
-                <InteractiveHoverButton
+                <Link
                   href="#contact"
                   onClick={() => {
                     setIsMobileOpen(false);
                     setMobileSubmenuId(null);
                   }}
-                  className="flex-1"
+                  className="flex h-11 flex-1 items-center justify-center rounded-[40px] bg-white/[0.12] px-6 text-[14px] font-medium text-white transition-colors hover:bg-white/[0.2]"
                 >
                   Contact
-                </InteractiveHoverButton>
-                <LiquidButton
+                </Link>
+                <Link
                   href="#resume"
-                  variant="dark"
                   onClick={() => {
                     setIsMobileOpen(false);
                     setMobileSubmenuId(null);
                   }}
-                  className="flex-1 gap-1.5"
+                  className="flex h-11 flex-1 items-center justify-center gap-1.5 rounded-[40px] bg-white px-6 text-[14px] font-medium text-black transition-colors hover:bg-white/85"
                 >
                   <span>Resume</span>
                   <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
-                </LiquidButton>
+                </Link>
               </div>
             </div>
           </div>
