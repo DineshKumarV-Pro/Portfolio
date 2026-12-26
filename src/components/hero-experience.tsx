@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import Preloader from './preloader';
 
 const navigation = [
   { label: 'Work', href: '#work' },
@@ -231,5 +232,5 @@ export default function HeroExperience() {
     };
   }, []);
 
-  return <div className="portfolio-root" ref={root}><PortfolioHeader /><main id="main"><Hero /></main></div>;
+  return <div className="portfolio-root" ref={root}><Preloader /><PortfolioHeader /><main id="main"><Hero /></main></div>;
 }
