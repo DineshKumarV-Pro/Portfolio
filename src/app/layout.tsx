@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "../components/hero/hero.css";
 import { PortfolioHeader } from "@/components/header/PortfolioHeader";
 
 export const metadata: Metadata = {
