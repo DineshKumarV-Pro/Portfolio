@@ -1862,8 +1862,13 @@ html.f-loading body {
   position: relative;
 }
 
+html.tone-live .work,
 html.tone-live #chapters > [data-tone]:not(.f-kw) {
   background: transparent;
+}
+
+html.tone-live .f-page {
+  transition: none;
 }
 
 .f-grid {

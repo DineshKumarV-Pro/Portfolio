@@ -28,58 +28,61 @@ export function AboutSection() {
 
     const setPageTone = (tone: "white" | "black") => {
       html.dataset.activeTone = tone;
-      if (!pageBg) return;
-
-      const color = tone === "white" ? TONE_WHITE : TONE_BLACK;
-      if (prefersReduced) {
-        pageBg.style.backgroundColor = color;
-        return;
+      if (prefersReduced && pageBg) {
+        pageBg.style.backgroundColor = tone === "white" ? TONE_WHITE : TONE_BLACK;
       }
-
-      gsap.to(pageBg, {
-        backgroundColor: color,
-        duration: 0.45,
-        ease: "power2.out",
-        overwrite: "auto",
-      });
     };
 
     const ctx = gsap.context(() => {
-      // Crossfade page background between dark (#work) and light (#about)
-      ScrollTrigger.create({
-        trigger: sectionEl,
-        start: "top 52%",
-        end: "bottom 52%",
-        onEnter: () => setPageTone("white"),
-        onEnterBack: () => setPageTone("white"),
-        onLeave: () => setPageTone("black"),
-        onLeaveBack: () => setPageTone("black"),
-      });
-
-      const workEl = document.querySelector("#work");
-      if (workEl) {
-        ScrollTrigger.create({
-          trigger: workEl,
-          start: "top 52%",
-          end: "bottom 52%",
-          onEnter: () => setPageTone("black"),
-          onEnterBack: () => setPageTone("black"),
-        });
+      // Smoothly scrub the unified full-viewport .f-page background
+      // from #0f0000 through warm taupe to #f6efed with zero hard seam.
+      if (pageBg) {
+        if (prefersReduced) {
+          ScrollTrigger.create({
+            trigger: sectionEl,
+            start: "top 60%",
+            end: "bottom 40%",
+            onEnter: () => setPageTone("white"),
+            onEnterBack: () => setPageTone("white"),
+            onLeave: () => setPageTone("black"),
+            onLeaveBack: () => setPageTone("black"),
+          });
+        } else {
+          gsap.fromTo(
+            pageBg,
+            { backgroundColor: TONE_BLACK },
+            {
+              backgroundColor: TONE_WHITE,
+              ease: "none",
+              scrollTrigger: {
+                trigger: sectionEl,
+                start: "top 95%",
+                end: "top 30%",
+                scrub: true,
+                onUpdate: (self) => {
+                  html.dataset.activeTone =
+                    self.progress >= 0.45 ? "white" : "black";
+                },
+              },
+            }
+          );
+        }
       }
 
-      // Word-by-word scroll-scrubbed opacity reveal matching Melon reference
+      // Word-by-word scroll-scrubbed opacity reveal matched to Melon's timing
       const words = gsap.utils.toArray<HTMLElement>(".f-lede .f-w", sectionEl);
-      if (words.length > 0 && !prefersReduced) {
+      const ledeEl = sectionEl.querySelector(".f-lede");
+      if (words.length > 0 && ledeEl && !prefersReduced) {
         gsap.set(words, { opacity: 0.18 });
         gsap.to(words, {
           opacity: 1,
           stagger: 0.04,
           ease: "none",
           scrollTrigger: {
-            trigger: sectionEl.querySelector(".f-lede"),
-            start: "top 80%",
-            end: "bottom 45%",
-            scrub: 0.5,
+            trigger: ledeEl,
+            start: "top 92%",
+            end: "top 30%",
+            scrub: 0.4,
           },
         });
       }
@@ -87,8 +90,14 @@ export function AboutSection() {
 
     // Sync initial tone accurately on direct load or refresh mid-page
     const rect = sectionEl.getBoundingClientRect();
-    const midY = window.innerHeight * 0.52;
-    setPageTone(rect.top <= midY && rect.bottom >= midY ? "white" : "black");
+    const vh = window.innerHeight;
+    if (rect.top <= vh * 0.3) {
+      if (pageBg) pageBg.style.backgroundColor = TONE_WHITE;
+      html.dataset.activeTone = "white";
+    } else if (rect.top >= vh * 0.95) {
+      if (pageBg) pageBg.style.backgroundColor = TONE_BLACK;
+      html.dataset.activeTone = "black";
+    }
 
     const refresh = () => ScrollTrigger.refresh();
     if (document.fonts && document.fonts.ready) {
