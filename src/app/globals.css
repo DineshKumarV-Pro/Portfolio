@@ -1674,3 +1674,163 @@ html.pj-open {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   Preloader (Reconstructed verbatim from live https://melon.studio/)
+   ========================================================================== */
+
+html.motion:not(.motion-revealed):has(#hero) .hero__logo-blend,
+html.motion:not(.motion-revealed):has(#hero) .hero__silhouette,
+html.motion:not(.motion-revealed):has(#hero) .topbar__logo img,
+html.motion:not(.motion-revealed):has(#hero) .atf-what {
+  visibility: hidden;
+}
+
+.f-ld {
+  display: none;
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  z-index: 200;
+  color: var(--ink);
+  font-size: 16px;
+  pointer-events: auto;
+  overflow: hidden;
+  user-select: none;
+}
+
+html.f-loading .f-ld {
+  display: block;
+}
+
+html.f-loading body {
+  overflow: clip;
+}
+
+.f-ld__sheet {
+  position: absolute;
+  inset: 0;
+  background: var(--red);
+  will-change: transform;
+}
+
+.f-ld__panel {
+  position: absolute;
+  inset: 0;
+  background: var(--black);
+  will-change: transform;
+}
+
+.f-ld__content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  will-change: opacity;
+}
+
+.f-ld__mark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 154px;
+  height: 70px;
+  transform: translate(-50%, -50%);
+}
+
+.f-ld__mark-ghost,
+.f-ld__mark-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--ink);
+  -webkit-mask: url("/hero/Logo-dinesh-kumar.svg") 50% / contain no-repeat;
+  mask: url("/hero/Logo-dinesh-kumar.svg") 50% / contain no-repeat;
+}
+
+.f-ld__mark-ghost {
+  opacity: 0.2;
+}
+
+.f-ld__mark-fill {
+  clip-path: inset(0% 100% 0% 0%);
+  will-change: clip-path;
+}
+
+.f-ld__labels {
+  position: absolute;
+  bottom: 45px;
+  left: var(--gutter);
+  display: grid;
+  font: 500 var(--fs-meta) / 1 var(--font-mono);
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+.f-ld__label {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: center;
+}
+
+.f-ld__mask {
+  display: inline-block;
+  overflow: hidden;
+  margin-bottom: -0.25em;
+  padding-bottom: 0.25em;
+}
+
+.f-ld__ln {
+  display: inline-flex;
+}
+
+.f-ld__ch {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.f-ld__count {
+  position: absolute;
+  bottom: 40px;
+  right: var(--gutter);
+  display: flex;
+  align-items: flex-start;
+  font: 400 clamp(72px, 12.5vw, 216px) / 0.78 var(--font-mono);
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.f-ld__pct {
+  font-size: 0.26em;
+  opacity: 0.55;
+  margin: 0.08em 0 0 0.22em;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.f-ld__bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 0.5em;
+  background: var(--red);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+@media (max-width: 809.98px) {
+  .f-ld__mark {
+    width: 110px;
+    height: 50px;
+  }
+  .f-ld__labels {
+    bottom: 32px;
+    left: 16px;
+  }
+  .f-ld__count {
+    bottom: 30px;
+    right: 16px;
+    font-size: clamp(64px, 24vw, 120px);
+  }
+}

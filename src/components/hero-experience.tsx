@@ -60,37 +60,60 @@ export function HeroExperience() {
       gsap.ticker.lagSmoothing(0);
     }
 
+    let entrancePlayed = false;
+    let onPreloaderReveal: (() => void) | null = null;
+
     const ctx = gsap.context(() => {
       if (prefersReduced) return;
 
-      // Coordinated entrance matching Melon Studio timing & easing
-      gsap.from(".hero__logo-blend, .hero__silhouette", {
-        y: 28,
-        opacity: 0,
-        duration: 0.95,
-        ease: "power3.out",
-        clearProps: "opacity,transform",
-      });
+      const playEntrance = () => {
+        if (entrancePlayed) return;
+        entrancePlayed = true;
 
-      gsap.from(".atf-st, .atf-meta__l", {
-        y: 20,
-        opacity: 0,
-        duration: 0.8,
-        stagger: 0.08,
-        delay: 0.14,
-        ease: "power3.out",
-        clearProps: "opacity,transform",
-      });
+        // Coordinated entrance matching Melon Studio timing & easing
+        gsap.from(".hero__logo-blend, .hero__silhouette", {
+          y: 28,
+          opacity: 0,
+          duration: 0.95,
+          ease: "power3.out",
+          clearProps: "opacity,transform",
+        });
 
-      gsap.from(".topbar__logo, .topbar__nav a", {
-        y: -12,
-        opacity: 0,
-        duration: 0.65,
-        stagger: 0.04,
-        delay: 0.06,
-        ease: "power2.out",
-        clearProps: "opacity,transform",
-      });
+        gsap.from(".atf-st, .atf-meta__l", {
+          y: 20,
+          opacity: 0,
+          duration: 0.8,
+          stagger: 0.08,
+          delay: 0.14,
+          ease: "power3.out",
+          clearProps: "opacity,transform",
+        });
+
+        gsap.from(".topbar__logo, .topbar__nav a", {
+          y: -12,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.04,
+          delay: 0.06,
+          ease: "power2.out",
+          clearProps: "opacity,transform",
+        });
+      };
+
+      const waitingForPreloader =
+        html.classList.contains("f-loading") &&
+        !html.classList.contains("motion-revealed");
+
+      if (waitingForPreloader) {
+        onPreloaderReveal = () => {
+          ctx.add(playEntrance);
+        };
+        window.addEventListener("dk:preloader-reveal", onPreloaderReveal, {
+          once: true,
+        });
+      } else {
+        playEntrance();
+      }
 
       // Scroll-linked Hero parallax & bottom fade
       const heroEl = document.querySelector("#hero");
@@ -116,6 +139,9 @@ export function HeroExperience() {
     window.addEventListener("resize", refresh);
 
     return () => {
+      if (onPreloaderReveal) {
+        window.removeEventListener("dk:preloader-reveal", onPreloaderReveal);
+      }
       window.removeEventListener("resize", refresh);
       ctx.revert();
       if (rafCallback) gsap.ticker.remove(rafCallback);

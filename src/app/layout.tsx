@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Preloader } from "@/components/preloader";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -7,14 +8,25 @@ export const metadata: Metadata = {
     "Personal portfolio of Dinesh Kumar (Dk) — Developer, Product Builder, and Entrepreneur based in India.",
 };
 
+const PRELOADER_GATE_SCRIPT = `(function(){var h=document.documentElement;h.classList.add('motion');try{history.scrollRestoration='manual'}catch(e){}if(/^\\/(?:work\\/[^/]+\\/?)?$/.test(location.pathname)){h.classList.add('f-loading')}else{h.classList.add('motion-revealed')}setTimeout(function(){if(!h.classList.contains('motion-live')){h.classList.remove('motion','f-loading');h.classList.add('motion-revealed','motion-timeout')}},10000)})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{ __html: PRELOADER_GATE_SCRIPT }}
+        />
+        <link
+          rel="preload"
+          href="/hero/Logo-dinesh-kumar.svg"
+          as="image"
+          type="image/svg+xml"
+        />
         <link
           rel="preload"
           href="/fonts/early-sans-variable-normal.woff2"
@@ -51,7 +63,10 @@ export default function RootLayout({
           fetchPriority="high"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <Preloader />
+        {children}
+      </body>
     </html>
   );
 }
