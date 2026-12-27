@@ -19,7 +19,7 @@ export const HERO_NAV_ITEMS: readonly NavItem[] = [
   { label: "work", href: "#work" },
   { label: "services", href: "#services" },
   { label: "pricing", href: "#pricing" },
-  { label: "articles", href: "#articles" },
+  { label: "articles", href: "#insights" },
   { label: "about", href: "#about" },
   { label: "contact", href: "#contact" },
 ] as const;

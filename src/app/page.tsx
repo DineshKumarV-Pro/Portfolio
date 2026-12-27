@@ -2,6 +2,7 @@ import { HeroExperience } from "@/components/hero-experience";
 import { LatestWorkSection } from "@/components/latest-work-section";
 import { AboutSection } from "@/components/about-section";
 import { ExperienceSection } from "@/components/experience-section";
+import { InsightsSection } from "@/components/insights-section";
 
 export default function HomePage() {
   return (
@@ -16,6 +17,7 @@ export default function HomePage() {
         <div id="chapters">
           <AboutSection />
           <ExperienceSection />
+          <InsightsSection />
         </div>
       </main>
     </>
