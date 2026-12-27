@@ -1,5 +1,6 @@
 import { HeroExperience } from "@/components/hero-experience";
 import { LatestWorkSection } from "@/components/latest-work-section";
+import { AboutSection } from "@/components/about-section";
 
 export default function HomePage() {
   return (
@@ -11,6 +12,9 @@ export default function HomePage() {
       <main id="main" tabIndex={-1}>
         <HeroExperience />
         <LatestWorkSection />
+        <div id="chapters">
+          <AboutSection />
+        </div>
       </main>
     </>
   );
