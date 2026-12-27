@@ -204,12 +204,23 @@ export default function HeroExperience() {
 
     const scope = root.current;
     if (!scope) return;
+    let onPreloaderReady: (() => void) | undefined;
     const context = gsap.context(() => {
       if (reducedMotion) return;
-      gsap.from('.hero__logo-blend, .hero__silhouette', { y: 28, opacity: 0, duration: 0.95, ease: 'power3.out', clearProps: 'opacity,transform' });
-      gsap.from('.atf-st, .atf-meta__l', { y: 20, opacity: 0, duration: 0.8, stagger: 0.08, delay: 0.14, ease: 'power3.out', clearProps: 'opacity,transform' });
-      gsap.from('.topbar__logo, .topbar__nav a', { y: -12, opacity: 0, duration: 0.65, stagger: 0.04, delay: 0.06, ease: 'power2.out', clearProps: 'opacity,transform' });
       const html = document.documentElement;
+      let entranceStarted = false;
+      onPreloaderReady = () => {
+        if (entranceStarted) return;
+        entranceStarted = true;
+        delete html.dataset.preloaderReady;
+        context.add(() => {
+          const entrance = gsap.timeline();
+          entrance.from('.hero__logo-blend, .hero__silhouette', { y: 28, opacity: 0, duration: 0.95, ease: 'power3.out', clearProps: 'opacity,transform' }, 0);
+          entrance.from('.topbar__logo, .topbar__nav a', { y: -12, opacity: 0, duration: 0.65, stagger: 0.04, ease: 'power2.out', clearProps: 'opacity,transform' }, 0.06);
+          entrance.from('.atf-st, .atf-meta__l', { y: 20, opacity: 0, duration: 0.8, stagger: 0.08, ease: 'power3.out', clearProps: 'opacity,transform' }, 0.14);
+        });
+      };
+      document.addEventListener('portfolio:preloader-ready', onPreloaderReady);
       ScrollTrigger.create({
         trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true,
         onUpdate: ({ progress }) => {
@@ -218,12 +229,14 @@ export default function HeroExperience() {
         },
       });
     }, scope);
+    if (!reducedMotion && document.documentElement.dataset.preloaderReady === 'true') onPreloaderReady?.();
 
     const refresh = () => ScrollTrigger.refresh();
     void document.fonts.ready.then(refresh);
     window.addEventListener('resize', refresh);
     return () => {
       window.removeEventListener('resize', refresh);
+      if (onPreloaderReady) document.removeEventListener('portfolio:preloader-ready', onPreloaderReady);
       context.revert();
       if (rafCallback) gsap.ticker.remove(rafCallback);
       lenis?.destroy();

@@ -74,7 +74,14 @@ export default function Preloader() {
       setProgress(100);
       setStatus('Ready');
       const overlay = overlayRef.current;
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !overlay) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        setVisible(false);
+        html.classList.remove('preloader-active');
+        return;
+      }
+      html.dataset.preloaderReady = 'true';
+      document.dispatchEvent(new Event('portfolio:preloader-ready'));
+      if (!overlay) {
         setVisible(false);
         html.classList.remove('preloader-active');
         return;
@@ -94,6 +101,7 @@ export default function Preloader() {
       cancelled = true;
       exit?.kill();
       html.classList.remove('preloader-active');
+      delete html.dataset.preloaderReady;
     };
   }, []);
 
