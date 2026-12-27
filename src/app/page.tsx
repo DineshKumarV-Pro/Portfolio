@@ -1,4 +1,5 @@
 import { HeroExperience } from "@/components/hero-experience";
+import { LatestWorkSection } from "@/components/latest-work-section";
 
 export default function HomePage() {
   return (
@@ -9,6 +10,7 @@ export default function HomePage() {
       <div className="f-page" aria-hidden="true" />
       <main id="main" tabIndex={-1}>
         <HeroExperience />
+        <LatestWorkSection />
       </main>
     </>
   );
