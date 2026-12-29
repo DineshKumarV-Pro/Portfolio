@@ -1,0 +1,129 @@
+/* Reconstructed from reference-evidence/04-CSS/stylesheets/1d4ba43b6a5f.css */
+
+.f-ld {
+  z-index: 200;
+  height: 100dvh;
+  color: var(--ink);
+  pointer-events: auto;
+  font-size: 16px;
+  position: fixed;
+  inset: 0;
+}
+
+html.f-loading .f-ld {
+  display: block;
+}
+
+.f-ld__sheet {
+  background: var(--red);
+  position: absolute;
+  inset: 0;
+}
+
+.f-ld__panel {
+  background: var(--black);
+  position: absolute;
+  inset: 0;
+}
+
+.f-ld__content {
+  position: absolute;
+  inset: 0;
+}
+
+.f-ld__mark {
+  width: 154px;
+  height: 70px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.f-ld__mark-ghost,
+.f-ld__mark-fill {
+  background: var(--ink);
+  position: absolute;
+  inset: 0;
+  -webkit-mask: url(/brand/Logo-dinesh-kumar.svg) 50% / contain no-repeat;
+  mask: url(/brand/Logo-dinesh-kumar.svg) 50% / contain no-repeat;
+}
+
+.f-ld__mark-ghost {
+  opacity: 0.2;
+}
+
+.f-ld__mark-fill {
+  clip-path: inset(0% 100% 0% 0%);
+}
+
+.f-ld__labels {
+  left: var(--gutter);
+  font: 500 var(--fs-meta) / 1 var(--font-mono);
+  letter-spacing: 0;
+  display: grid;
+  position: absolute;
+  bottom: 45px;
+}
+
+.f-ld__label {
+  white-space: nowrap;
+  visibility: hidden;
+  grid-area: 1 / 1;
+  margin-bottom: -0.25em;
+  padding-bottom: 0.25em;
+}
+
+.f-ld__mask {
+  margin-bottom: -0.25em;
+  padding-bottom: 0.25em;
+}
+
+.f-ld__count {
+  right: var(--gutter);
+  font: 400 clamp(72px, 12.5vw, 216px) / 0.78 var(--font-mono);
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums;
+  align-items: flex-start;
+  margin: 0;
+  display: flex;
+  position: absolute;
+  bottom: 40px;
+}
+
+.f-ld__pct {
+  letter-spacing: 0;
+  opacity: 0.55;
+  margin: 0.08em 0 0 0.22em;
+  font-size: 0.26em;
+  line-height: 1;
+}
+
+.f-ld__bar {
+  background: var(--red);
+  transform-origin: 0;
+  height: 0.5em;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transform: scaleX(0);
+}
+
+@media (max-width: 809.98px) {
+  .f-ld__mark {
+    width: 110px;
+    height: 50px;
+  }
+
+  .f-ld__labels {
+    bottom: 32px;
+    left: 16px;
+  }
+
+  .f-ld__count {
+    font-size: clamp(64px, 24vw, 120px);
+    bottom: 30px;
+    right: 16px;
+  }
+}

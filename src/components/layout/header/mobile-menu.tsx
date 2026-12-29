@@ -253,7 +253,7 @@ export function MobileMenu({
                                   ))}
                                 </span>
                                 {item.count !== undefined && (
-                                  <sup className="mn__count">({item.count})</sup>
+                                  <sup className="mn__count">{item.count}</sup>
                                 )}
                               </span>
                             </span>

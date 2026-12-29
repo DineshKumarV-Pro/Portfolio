@@ -3,7 +3,7 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -14,6 +14,69 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
  */
 export function LatestWorkEffects() {
   const scopeRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const section = document.getElementById("work");
+    if (!section) return;
+
+    const prefersReduced = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (prefersReduced) return;
+
+    const ac = new AbortController();
+    const cards = section.querySelectorAll<HTMLElement>("#track .proj");
+
+    for (const card of cards) {
+      const link = card.querySelector<HTMLAnchorElement>(".proj__card");
+      const video = card.querySelector<HTMLVideoElement>(".proj__vid");
+      if (!link || !video) continue;
+
+      const startVideo = () => {
+        if (!video.src && video.dataset.src) {
+          video.src = video.dataset.src;
+        }
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.then === "function") {
+          playPromise
+            .then(() => {
+              if (card.matches(":hover") || link.matches(":focus-visible")) {
+                card.classList.add("is-vid");
+              }
+            })
+            .catch(() => {});
+        } else {
+          card.classList.add("is-vid");
+        }
+      };
+
+      const stopVideo = () => {
+        card.classList.remove("is-vid");
+        video.pause();
+      };
+
+      link.addEventListener(
+        "pointerenter",
+        (ev) => {
+          if (ev.pointerType === "mouse" || ev.pointerType === "pen") {
+            startVideo();
+          }
+        },
+        { signal: ac.signal },
+      );
+      link.addEventListener("pointerleave", stopVideo, { signal: ac.signal });
+      link.addEventListener("focus", startVideo, { signal: ac.signal });
+      link.addEventListener("blur", stopVideo, { signal: ac.signal });
+    }
+
+    return () => {
+      ac.abort();
+      for (const card of cards) {
+        card.classList.remove("is-vid");
+        card.querySelector<HTMLVideoElement>(".proj__vid")?.pause();
+      }
+    };
+  }, []);
 
   useGSAP(
     () => {

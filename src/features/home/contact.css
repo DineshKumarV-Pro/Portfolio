@@ -1,0 +1,32 @@
+/* Reconstructed from reference-evidence/04-CSS/stylesheets/8487032f34c8.css */
+
+.f-contact {
+  padding: 22.5vh 0 3vh;
+}
+
+.f-contact__mail {
+  font: 300 clamp(2.6rem, 8vw, 9.5rem) / 0.95 var(--font);
+  letter-spacing: -0.055em;
+  color: inherit;
+  --u-h: 2px;
+  --u-y: 0px;
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding-bottom: 0.1em;
+}
+
+.f-contact__go {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin-top: 5vh;
+}
+
+@media (max-width: 809.98px) {
+  .f-contact {
+    padding: 7.5vh 0 10.5vh;
+  }
+
+  .f-contact__mail {
+    font-size: clamp(1.9rem, 9.4vw, 3.6rem);
+  }
+}

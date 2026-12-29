@@ -1,0 +1,239 @@
+/* Reconstructed from reference-evidence/04-CSS/stylesheets/5b0ad1eb3cf1.css */
+
+.f-kw {
+  position: relative;
+}
+
+.f-kw-bg {
+  pointer-events: none;
+  z-index: 0;
+  position: absolute;
+  inset: 0 0 -27px;
+  overflow: clip;
+}
+
+.f-kw-grain {
+  background: url(/brand/kind-words-grain-desktop.webp) 0 0 / 100% 100% no-repeat;
+  width: 131.875%;
+  position: absolute;
+  inset: 0 auto 0 -17.2917%;
+  -webkit-mask-image: linear-gradient(#000 0 calc(100% - 120px), #0000 100%);
+  mask-image: linear-gradient(#000 0 calc(100% - 120px), #0000 100%);
+}
+
+.f-kw > section {
+  z-index: 1;
+  background: 0 0;
+  position: relative;
+}
+
+.f-rv {
+  padding: 19vh 0 10.5vh;
+}
+
+.f-rv__title {
+  font: 300 clamp(4rem, 12vw, 11rem) / 0.86 var(--font);
+  letter-spacing: -0.05em;
+  grid-column: 1 / -1;
+}
+
+.f-rv__box {
+  --f-rv-q: clamp(1.6rem, 2.9vw, 3.25rem);
+  --f-rv-m: calc(var(--f-rv-q) * 4);
+  outline: none;
+  grid-column: 4 / -1;
+  max-width: 58rem;
+  margin-top: 7vh;
+  position: relative;
+}
+
+.f-rv__box:focus-visible {
+  outline: 2px solid oklch(from var(--ink) l c h / 0.5);
+  outline-offset: 24px;
+  border-radius: 4px;
+}
+
+.f-rv__mark {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  top: calc(var(--f-rv-q) * 0.257 - var(--f-rv-m) * 0.03);
+  right: calc(100% + var(--f-rv-q) * 0.34 - var(--f-rv-m) * 0.05);
+  height: calc(var(--f-rv-m) * 0.297);
+  font: 300 var(--f-rv-m) / 1 var(--font);
+  letter-spacing: 0;
+  color: var(--ink);
+  display: flow-root;
+  position: absolute;
+  overflow: clip;
+}
+
+.f-rv__mark-in {
+  margin-top: -0.114em;
+  display: block;
+}
+
+.f-rv__stage {
+  display: grid;
+}
+
+.f-rv__item {
+  grid-area: 1 / 1;
+  margin: 0;
+}
+
+.f-rv__item[hidden] {
+  visibility: hidden;
+  display: block;
+}
+
+.f-rv__quote {
+  font: 400 clamp(1.6rem, 3vw, 3.25rem) / 1.1 var(--font);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.f-rv__who {
+  font: 700 19px / 1.25 var(--font);
+  letter-spacing: -0.012em;
+  align-items: center;
+  margin-top: 24px;
+  display: flex;
+}
+
+.f-rv__dash {
+  background: var(--ink);
+  flex: none;
+  width: 32px;
+  height: 1px;
+  margin-right: 14px;
+}
+
+.f-rv__name {
+  font-weight: 800;
+}
+
+.f-rv__role {
+  margin-left: 12px;
+}
+
+.f-rv__case {
+  font: 700 19px / 1.25 var(--font);
+  letter-spacing: -0.012em;
+  margin: 10px 0 0 46px;
+}
+
+.f-rv__link {
+  color: inherit;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.f-rv__arr {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.55;
+  width: 14px;
+  height: 14px;
+  transition: transform 0.45s var(--appear-ease), opacity 0.3s;
+  flex: none;
+}
+
+.f-rv__link:hover .f-rv__arr,
+.f-rv__link:focus-visible .f-rv__arr {
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+.f-rv__nav {
+  align-items: center;
+  gap: 18px;
+  margin-top: 48px;
+  display: flex;
+}
+
+.f-rv__btn {
+  border: 1px solid oklch(from var(--ink) l c h / 0.3);
+  width: 48px;
+  height: 48px;
+  color: var(--ink);
+  font: 400 18px / 1 var(--font);
+  cursor: pointer;
+  background: 0 0;
+  border-radius: 50%;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.f-rv__btn:hover {
+  border-color: oklch(from var(--ink) l c h / 0.8);
+}
+
+.f-rv__count {
+  font: 500 12px / 16px var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.f-rv__sep {
+  margin: 0 4px;
+}
+
+@media (max-width: 809.98px) {
+  .f-kw-grain {
+    background-image: url(/brand/kind-words-grain-phone.webp);
+  }
+
+  .f-rv {
+    padding: 13.5vh 0 7.5vh;
+  }
+
+  .f-rv__title {
+    text-wrap: balance;
+    font-size: clamp(3rem, 15vw, 4.5rem);
+  }
+
+  .f-rv__box {
+    grid-column: 1 / -1;
+  }
+
+  .f-rv__mark {
+    margin: 0 0 calc(var(--f-rv-q) * 0.3) calc(var(--f-rv-m) * -0.07);
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+
+  .f-rv__who {
+    grid-template-columns: auto 1fr;
+    gap: 2px 12px;
+    margin-top: 24px;
+    display: grid;
+  }
+
+  .f-rv__dash {
+    grid-row: 1;
+    margin: 0;
+  }
+
+  .f-rv__role {
+    text-wrap: balance;
+    grid-column: 2;
+    margin: 0;
+  }
+
+  .f-rv__case {
+    margin: 8px 0 0 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .f-rv__arr,
+  .f-rv__btn {
+    transition: none;
+  }
+}

@@ -37,12 +37,13 @@ export function InsightsSection() {
             data-post={INSIGHT_POSTS[0].slug}
           >
             {INSIGHT_POSTS.map((post, idx) => (
-              <span
-                key={post.slug}
-                className={`pfx__l hb1-peek__l${idx === 0 ? " is-on" : ""}`}
-                data-slug={post.slug}
-              >
-                <img
+                <span
+                  key={post.slug}
+                  className={`pfx__l hb1-peek__l${idx === 0 ? " is-on" : ""}`}
+                  data-slug={post.slug}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element -- exact original dimensions and unoptimized local WebP assets */}
+                  <img
                   alt=""
                   loading="lazy"
                   width={1600}
@@ -94,6 +95,7 @@ export function InsightsSection() {
                   aria-hidden="true"
                   data-post-media="true"
                 >
+                  {/* eslint-disable-next-line @next/next/no-img-element -- exact original dimensions and unoptimized local WebP assets */}
                   <img
                     alt={post.thumbAlt}
                     loading="lazy"

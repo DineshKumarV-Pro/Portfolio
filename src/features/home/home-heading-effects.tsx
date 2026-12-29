@@ -30,7 +30,7 @@ export function HomeHeadingEffects() {
     // 1. Runtime splitting & width locking (only skip under reduced motion for hover swap)
     if (!prefersReduced) {
       const charTargets = document.querySelectorAll<HTMLElement>(
-        "#experience .f-title, #insights .f-title, #clients .f-clients__title",
+        "#work .work__heading, #experience .f-title, #insights .f-title, #clients .f-clients__title, #reviews .f-rv__title",
       );
       for (const el of charTargets) {
         const entry = attachTypeSwap(el, ac.signal, "char");
@@ -64,7 +64,7 @@ export function HomeHeadingEffects() {
     // 2. Liquid SVG filter (`data-liquid-head="0.12"`)
     if (!prefersReduced) {
       const liquidTargets = document.querySelectorAll<HTMLElement>(
-        "#about .f-lede, #experience .f-title, #insights .f-title, #clients .f-clients__title",
+        "#work .work__heading, #about .f-lede, #experience .f-title, #insights .f-title, #clients .f-clients__title, #reviews .f-rv__title",
       );
 
       for (const el of liquidTargets) {
@@ -72,6 +72,14 @@ export function HomeHeadingEffects() {
         liquidControllers.push(ctrl);
 
         const state = { sp: 0 };
+
+        // If the heading is already visible on load/refresh, keep it crisp
+        // instead of leaving it stuck as a blurred red blob at the bottom edge.
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          ctrl.setSharp();
+          continue;
+        }
+
         ctrl.setProgress(0);
 
         const startAnim = () => {
@@ -87,7 +95,7 @@ export function HomeHeadingEffects() {
 
         const st = ScrollTrigger.create({
           trigger: el,
-          start: "top 88%",
+          start: "top 98%",
           once: true,
           onEnter: startAnim,
         });

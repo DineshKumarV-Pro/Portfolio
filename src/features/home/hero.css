@@ -11,9 +11,9 @@
   --wm-stop1: #1497ac;
   --sil-color: #b80000;
   --sil-start: 20%;
-  --wm-ratio: 3.08681;
-  --wm-top: 0.8vh;
-  --wm-foot: calc(var(--wm-top) + 32.4vw);
+  --wm-ratio: 3.42785;
+  --wm-top: var(--wm-offset);
+  --wm-foot: calc(var(--wm-top) + 29.2vw);
   z-index: 0;
   height: var(--atf-hero);
   isolation: isolate;
@@ -100,8 +100,8 @@
 
 .hero__wordmark,
 .hero__silhouette {
-  -webkit-mask: url(/brand/melon-gradient-tlo.svg) 50% / 100% 100% no-repeat;
-  mask: url(/brand/melon-gradient-tlo.svg) 50% / 100% 100% no-repeat;
+  -webkit-mask: url(/brand/dinesh-wordmark.svg) 50% / 100% 100% no-repeat;
+  mask: url(/brand/dinesh-wordmark.svg) 50% / 100% 100% no-repeat;
 }
 
 .hero__wordmark {
@@ -213,7 +213,7 @@
 }
 
 .atf-what {
-  top: calc(0.8vh + 32.4vw + clamp(14px, 1.5vw, 28px));
+  top: calc(var(--wm-offset) + 30.5vw + clamp(10px, 1.2vw, 20px));
   left: var(--gutter);
   right: var(--gutter);
   column-gap: var(--f-gap);
@@ -269,7 +269,7 @@
 
 @media (max-width: 809.98px) {
   .hero {
-    --wm-top: calc(0.8vh + 58px);
+    --wm-top: calc(var(--wm-offset) + 58px);
     --wm-foot: calc(var(--wm-top) + 110vw / var(--wm-ratio));
     -webkit-mask-image: linear-gradient(
       to bottom,

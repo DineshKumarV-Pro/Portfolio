@@ -19,6 +19,7 @@ export function ExperienceSection() {
               <li className="f-row f-xp__row" key={item.company}>
                 <span className="f-rule" aria-hidden="true" />
                 <div className="f-row__in f-xp__main">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- exact original dimensions and unoptimized local logo tiles */}
                   <img
                     alt={item.alt}
                     loading="lazy"

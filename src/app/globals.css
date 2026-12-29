@@ -1,7 +1,7 @@
 /* Local self-hosted fonts copied from original-assets/fonts/ */
 @font-face {
   font-family: "early-sans-variable";
-  src: url("/fonts/early-sans-variable.woff2") format("woff2");
+  src: url("/fonts/early-sans-variable-italic.woff2") format("woff2");
   font-style: normal;
   font-weight: 300 900;
   font-display: swap;
@@ -65,7 +65,8 @@
   --gutter: 40px;
   --f-gap: 24px;
   --dot: 8px;
-  --atf-hero: max(83svh, calc(0.8vh + 32.4vw + 64px));
+  --wm-offset: clamp(48px, 6.5vh, 68px);
+  --atf-hero: max(83svh, calc(var(--wm-offset) + 30.5vw + 140px));
   --col-w: min(52vw, 92svh);
   --col-gap: 3.5rem;
   --cap-gap: 24px;
@@ -85,9 +86,10 @@
   :root {
     --gutter: 20px;
     --f-gap: 16px;
+    --wm-offset: 0.8vh;
     --atf-hero: max(
       62svh,
-      calc(0.8vh + 58px + 110vw / 3.08681 + 16vh + 200px)
+      calc(var(--wm-offset) + 58px + 110vw / 3.42785 + 16vh + 200px)
     );
     --col-w: calc(100vw - 48px);
     --col-gap: 5.5rem;
@@ -101,6 +103,18 @@
 
 html {
   background: var(--black);
+}
+
+html.home-smooth-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html.home-smooth-scroll::-webkit-scrollbar,
+html.home-smooth-scroll body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 body {
@@ -208,6 +222,32 @@ sup {
 #chapters {
   z-index: 3;
   position: relative;
+}
+
+/* Global scroll-linked tone canvas from reference-evidence/04-CSS/stylesheets/618f612816d6.css */
+html.motion-live .f-page {
+  z-index: -1;
+  background: var(--f-bg);
+  pointer-events: none;
+  visibility: hidden;
+  position: fixed;
+  inset: 0;
+}
+
+html:not(.motion-live) .f-page {
+  display: none;
+}
+
+html.motion-live body:has(.f-page) [data-tone] {
+  --f-bg: inherit;
+  --f-fg: inherit;
+  --f-fg2: inherit;
+  --f-rule: inherit;
+  background: 0 0;
+}
+
+html.motion-live body:has(.f-page) {
+  background: 0 0;
 }
 
 .f-grid {

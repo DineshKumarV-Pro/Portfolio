@@ -51,6 +51,21 @@
   display: block;
 }
 
+.proj__vid {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s var(--ease-ui);
+}
+
+.proj.is-vid .proj__vid {
+  opacity: 1;
+}
+
 .proj__cap {
   top: 0;
   right: calc(100% + var(--cap-gap) + 8px);
@@ -246,7 +261,8 @@
 @media (prefers-reduced-motion: reduce) {
   .f-showall::after,
   .f-roll__t,
-  .f-showall__arr {
+  .f-showall__arr,
+  .proj__vid {
     transition: none;
   }
 }

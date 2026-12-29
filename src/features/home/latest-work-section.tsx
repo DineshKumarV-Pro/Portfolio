@@ -58,6 +58,15 @@ export function LatestWorkSection() {
                 style={{ color: "transparent" }}
                 src={project.thumbnail}
               />
+              <video
+                className="proj__vid"
+                data-src={`/media/videos/${project.video}.webm`}
+                muted
+                loop
+                playsInline
+                preload="none"
+                aria-hidden="true"
+              />
             </Link>
             <div className="proj__cap">
               <h3 className="proj__title">{project.title}</h3>

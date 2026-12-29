@@ -61,9 +61,9 @@ export function SiteHeader({
           aria-label={logoAriaLabel}
         >
           <Image
-            src="/brand/Logo-melon.svg"
-            alt="melon studio"
-            width={110}
+            src="/brand/Logo-dinesh-kumar.svg"
+            alt="Dinesh Kumar"
+            width={114}
             height={50}
             loading="eager"
             priority
@@ -86,7 +86,7 @@ export function SiteHeader({
                 <span className="f-nav__in">
                   {item.label}
                   {item.count !== undefined && (
-                    <sup className="count">({item.count})</sup>
+                    <sup className="count">{item.count}</sup>
                   )}
                 </span>
               </Link>
@@ -109,9 +109,9 @@ export function SiteHeader({
           <div className="topbar-ink__bar">
             <span className="topbar__logo">
               <Image
-                src="/brand/Logo-melon.svg"
-                alt="melon studio"
-                width={110}
+                src="/brand/Logo-dinesh-kumar.svg"
+                alt="Dinesh Kumar"
+                width={114}
                 height={50}
                 loading="eager"
                 unoptimized
@@ -123,7 +123,7 @@ export function SiteHeader({
                   <span className="f-nav__in">
                     {item.label}
                     {item.count !== undefined && (
-                      <sup className="count">({item.count})</sup>
+                      <sup className="count">{item.count}</sup>
                     )}
                   </span>
                 </span>

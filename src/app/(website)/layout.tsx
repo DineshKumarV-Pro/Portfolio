@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { SiteFooter } from "@/components/layout/footer";
 import { SiteHeader } from "@/components/layout/header";
 
 export default function WebsiteLayout({
@@ -12,6 +13,7 @@ export default function WebsiteLayout({
       <main id="main" tabIndex={-1}>
         {children}
       </main>
+      <SiteFooter />
     </>
   );
 }

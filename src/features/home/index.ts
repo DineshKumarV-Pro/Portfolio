@@ -4,6 +4,8 @@ import "./about.css";
 import "./experience.css";
 import "./insights.css";
 import "./clients.css";
+import "./testimonials.css";
+import "./contact.css";
 import "./heading-effects.css";
 
 export { HeroSection } from "./hero-section";
@@ -12,4 +14,7 @@ export { AboutSection } from "./about-section";
 export { ExperienceSection } from "./experience-section";
 export { InsightsSection } from "./insights-section";
 export { ClientsSection } from "./clients-section";
+export { TestimonialsSection } from "./testimonials-section";
 export { HomeHeadingEffects } from "./home-heading-effects";
+export { SmoothScroll } from "./smooth-scroll";
+export { ToneEffects } from "./tone-effects";

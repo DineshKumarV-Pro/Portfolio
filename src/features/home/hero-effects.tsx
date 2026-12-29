@@ -53,8 +53,8 @@ export function HeroEffects() {
     let cancelled = false;
     let revertSplit: (() => void) | null = null;
 
-    // Fetch and split the original SVG mask into per-letter layers
-    fetch("/brand/melon-gradient-tlo.svg")
+    // Fetch and split the wordmark SVG mask into per-letter layers
+    fetch("/brand/dinesh-wordmark.svg")
       .then((res) => (res.ok ? res.text() : null))
       .then((svgText) => {
         if (cancelled || !svgText) return;
@@ -69,7 +69,7 @@ export function HeroEffects() {
           .filter((d): d is string => Boolean(d));
         if (!svg || !rawPaths.length) return;
 
-        const vb = (svg.getAttribute("viewBox") || "0 0 1920 622")
+        const vb = (svg.getAttribute("viewBox") || "0 0 1354 395")
           .split(/\s+/)
           .map(Number);
         const [vx, vy, vw, vh] = vb;

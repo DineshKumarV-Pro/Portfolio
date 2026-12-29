@@ -46,6 +46,7 @@ export function AboutSection() {
             </span>
           ))}
           <span className="f-w f-face" role="img" aria-label="Piotr">
+            {/* eslint-disable-next-line @next/next/no-img-element -- exact original dimensions and unoptimized local PNG portrait */}
             <img
               alt=""
               loading="lazy"

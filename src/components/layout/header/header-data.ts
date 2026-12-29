@@ -23,7 +23,7 @@ export const HEADER_COPY: Record<HeaderLocale, HeaderLocaleConfig> = {
   en: {
     locale: "en",
     homeHref: "/",
-    homeAriaLabel: "melon studio, home",
+    homeAriaLabel: "Dinesh Kumar, home",
     navAriaLabel: "Main",
     menuButtonLabel: "Menu",
     availability: "Open to new projects.",
@@ -40,7 +40,7 @@ export const HEADER_COPY: Record<HeaderLocale, HeaderLocaleConfig> = {
   pl: {
     locale: "pl",
     homeHref: "/pl",
-    homeAriaLabel: "melon studio, strona główna",
+    homeAriaLabel: "Dinesh Kumar, strona główna",
     navAriaLabel: "Menu główne",
     menuButtonLabel: "Menu",
     availability: "Open to new projects.",
@@ -56,7 +56,7 @@ export const HEADER_COPY: Record<HeaderLocale, HeaderLocaleConfig> = {
   },
 };
 
-export const HOME_LOGO_ARIA_LABEL = "melon studio, back to top";
+export const HOME_LOGO_ARIA_LABEL = "Dinesh Kumar, back to top";
 
 export function resolveHeaderLocale(pathname: string): HeaderLocale {
   return pathname === "/pl" || pathname.startsWith("/pl/") ? "pl" : "en";
