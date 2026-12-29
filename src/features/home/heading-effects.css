@@ -1,0 +1,58 @@
+/* Reconstructed from reference-evidence/04-CSS/stylesheets/6ce941813f59.css & 7ae4e4d26adc.css */
+
+[data-liquid-head] {
+  --liquid-from: var(--red);
+}
+
+.f-rv__title[data-liquid-head],
+.ab-cta [data-liquid-head] {
+  --liquid-from: var(--liquid-pink);
+}
+
+.f-lede .f-w[data-liquid-head] {
+  will-change: auto;
+}
+
+.fx-defs {
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+/* Type-swap character/word splitting & width-locking */
+.ts-w {
+  white-space: nowrap;
+}
+
+.ts-locked .ts-c {
+  width: var(--ts-w);
+  white-space: pre;
+  justify-content: center;
+  line-height: 0;
+  display: inline-flex;
+}
+
+.ts-c.is-alt {
+  font-family: var(--font-display);
+  font-synthesis: none;
+  font-weight: 400;
+  font-size: calc(1em * var(--ts-fit, 1));
+}
+
+.ts-measure .ts-c,
+.ts-measure-alt .ts-c {
+  width: auto;
+  font-size: inherit;
+  display: inline;
+}
+
+.ts-measure .ts-c {
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+.ts-measure-alt .ts-c {
+  font-family: var(--font-display);
+  font-synthesis: none;
+  font-weight: 400;
+}

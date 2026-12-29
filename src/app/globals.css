@@ -51,22 +51,33 @@
   --white: #f6efed;
   --red: #ff0000;
   --ink: #ffffff;
+  --muted: oklch(from var(--ink) l c h / 0.55);
   --f-bg: var(--black);
   --f-fg: var(--ink);
+  --f-fg2: var(--muted);
+  --f-rule: oklch(from var(--ink) l c h / 0.16);
   --f-inv: 0;
   --font: "early-sans-variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, monospace;
   --font-display: "lekick-regular", "early-sans-variable", ui-sans-serif,
     sans-serif;
+  --f-title-size: clamp(3.25rem, 7.4vw, 8.75rem);
   --gutter: 40px;
   --f-gap: 24px;
   --dot: 8px;
   --atf-hero: max(83svh, calc(0.8vh + 32.4vw + 64px));
+  --col-w: min(52vw, 92svh);
+  --col-gap: 3.5rem;
+  --cap-gap: 24px;
+  --appear-ease: cubic-bezier(0.11, 0.06, 0.18, 1);
   --ease-reveal: cubic-bezier(0.18, 0.66, 0.18, 1);
   --ease-under: cubic-bezier(0.18, 0.83, 0.27, 1);
   --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+  --fs-meta: 13px;
   --fs-small: 15px;
   --fs-body: 18px;
+  --f-meta: 400 14px / 1.35 var(--font);
+  --r-card: 16px;
   --d-fast: 0.16s;
 }
 
@@ -78,6 +89,9 @@
       62svh,
       calc(0.8vh + 58px + 110vw / 3.08681 + 16vh + 200px)
     );
+    --col-w: calc(100vw - 48px);
+    --col-gap: 5.5rem;
+    --cap-gap: 14px;
   }
 }
 
@@ -175,5 +189,73 @@ sup {
 @media (prefers-reduced-motion: reduce) {
   .f-u::after {
     transition: none;
+  }
+}
+
+/* Shared section tone & grid primitives from reference-evidence/04-CSS/stylesheets/aacc3455a4a9.css & 1d4ba43b6a5f.css */
+[data-tone] {
+  background: var(--f-bg);
+  color: var(--f-fg);
+}
+
+[data-tone="white"] {
+  --f-bg: var(--white);
+  --f-fg: var(--black);
+  --f-fg2: oklch(from var(--black) l c h / 0.62);
+  --f-rule: oklch(from var(--black) l c h / 0.16);
+}
+
+#chapters {
+  z-index: 3;
+  position: relative;
+}
+
+.f-grid {
+  column-gap: var(--f-gap);
+  padding: 0 var(--gutter);
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  display: grid;
+}
+
+.f-sec {
+  position: relative;
+}
+
+.f-rule {
+  background: var(--f-rule);
+  transform-origin: 0;
+  height: 1px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.f-row {
+  position: relative;
+}
+
+.f-row--end {
+  height: 1px;
+}
+
+.f-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.f-title {
+  font: 300 var(--f-title-size) / 0.86 var(--font);
+  letter-spacing: -0.05em;
+}
+
+@media (max-width: 809.98px) {
+  .f-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .f-title {
+    font-size: clamp(3rem, 15vw, 4.5rem);
   }
 }

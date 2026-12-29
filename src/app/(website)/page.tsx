@@ -1,13 +1,25 @@
-import { HeroSection } from "@/features/home";
+import {
+  AboutSection,
+  ClientsSection,
+  ExperienceSection,
+  HeroSection,
+  HomeHeadingEffects,
+  InsightsSection,
+  LatestWorkSection,
+} from "@/features/home";
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <div
-        aria-hidden="true"
-        style={{ minHeight: "100vh", background: "var(--black)" }}
-      />
+      <LatestWorkSection />
+      <div id="chapters">
+        <AboutSection />
+        <ExperienceSection />
+        <InsightsSection />
+        <ClientsSection />
+        <HomeHeadingEffects />
+      </div>
     </>
   );
 }
