@@ -1,0 +1,721 @@
+/* ==========================================================================
+   Melon Studio Header & Mobile Navigation Overlay
+   Reconstructed faithfully from reference-evidence/04-CSS/stylesheets:
+   - a9184a9f7be1.css (.topbar, .topbar-ink, .ew-bar, .bl-bar, .burger)
+   - 459bd37f0323.css (.mn mobile menu overlay)
+   - 618f612816d6.css (.f-nav-done entrance mask)
+   ========================================================================== */
+
+.topbar {
+  top: 22px;
+  left: var(--gutter);
+  right: var(--gutter);
+  z-index: 10;
+  pointer-events: none;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: flex;
+  position: fixed;
+  color: var(--ink);
+}
+
+.topbar > * {
+  pointer-events: auto;
+}
+
+.topbar.is-blend {
+  mix-blend-mode: difference;
+}
+
+@supports (animation-timeline: scroll()) {
+  .topbar.is-blend {
+    mix-blend-mode: normal;
+    animation: linear forwards topbar-blend;
+    animation-timeline: scroll(root);
+    animation-range: calc(var(--atf-hero) - 96px) 100%;
+  }
+}
+
+@supports not (animation-timeline: scroll()) {
+  html.motion:not(.motion-live) .topbar.is-blend {
+    mix-blend-mode: normal;
+  }
+}
+
+@keyframes topbar-blend {
+  0%,
+  to {
+    mix-blend-mode: difference;
+  }
+}
+
+html.motion-live .topbar.is-blend {
+  mix-blend-mode: difference;
+  animation: none;
+}
+
+html.f-solid .topbar.is-blend {
+  mix-blend-mode: normal;
+  color: var(--f-fg);
+}
+
+html.f-solid .topbar.is-blend .topbar__logo img {
+  filter: invert(var(--f-inv));
+}
+
+.topbar.is-blend::before {
+  content: "";
+  z-index: -1;
+  pointer-events: none;
+  inset: calc(-1 * var(--tb-top, 22px)) calc(-1 * var(--gutter))
+    calc(-1 * var(--tb-tail, 40px));
+  background: linear-gradient(
+    to bottom,
+    var(--f-bg) calc(100% - var(--tb-fade, 28px)),
+    color-mix(in srgb, var(--f-bg) 0%, transparent)
+  );
+  opacity: 0;
+  transition: opacity 0.3s var(--ease-ui);
+  position: absolute;
+}
+
+html.f-solid .topbar.is-blend::before {
+  opacity: 1;
+}
+
+/* Masked ink-over-wordmark duplicate layer used on the homepage hero */
+.topbar-ink {
+  z-index: 11;
+  width: 100%;
+  height: var(--atf-hero);
+  pointer-events: none;
+  -webkit-mask: url(/brand/melon-ink.svg) 0 calc(0.8vh + var(--hero-y, 0px)) /
+    100% auto no-repeat;
+  mask: url(/brand/melon-ink.svg) 0 calc(0.8vh + var(--hero-y, 0px)) / 100% auto
+    no-repeat;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.topbar-ink__bar {
+  top: 22px;
+  left: var(--gutter);
+  right: var(--gutter);
+  color: var(--black);
+  justify-content: space-between;
+  align-items: flex-start;
+  display: flex;
+  position: fixed;
+}
+
+.topbar-ink .topbar__logo img {
+  filter: invert();
+}
+
+html.motion .topbar:not(.f-wm-done) ~ .topbar-ink,
+html:is(.pj-open, .po-open, .menu-open) .topbar-ink {
+  visibility: hidden;
+}
+
+.topbar-ink .f-u[data-current]::after {
+  transform-origin: 0;
+  transform: scaleX(1);
+}
+
+.topbar:has(.topbar__nav > :first-child:is(.is-u, :focus-visible))
+  ~ .topbar-ink
+  .topbar__nav
+  > :first-child::after,
+.topbar:has(.topbar__nav > :nth-child(2):is(.is-u, :focus-visible))
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(2)::after,
+.topbar:has(.topbar__nav > :nth-child(3):is(.is-u, :focus-visible))
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(3)::after,
+.topbar:has(.topbar__nav > :nth-child(4):is(.is-u, :focus-visible))
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(4)::after,
+.topbar:has(.topbar__nav > :nth-child(5):is(.is-u, :focus-visible))
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(5)::after,
+.topbar:has(.topbar__nav > :nth-child(6):is(.is-u, :focus-visible))
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(6)::after {
+  transform-origin: 0;
+  transform: scaleX(1);
+}
+
+.topbar:has(.topbar__logo:focus-visible) ~ .topbar-ink .topbar__logo,
+.topbar:has(.topbar__nav > :first-child:focus-visible)
+  ~ .topbar-ink
+  .topbar__nav
+  > :first-child,
+.topbar:has(.topbar__nav > :nth-child(2):focus-visible)
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(2),
+.topbar:has(.topbar__nav > :nth-child(3):focus-visible)
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(3),
+.topbar:has(.topbar__nav > :nth-child(4):focus-visible)
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(4),
+.topbar:has(.topbar__nav > :nth-child(5):focus-visible)
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(5),
+.topbar:has(.topbar__nav > :nth-child(6):focus-visible)
+  ~ .topbar-ink
+  .topbar__nav
+  > :nth-child(6),
+.topbar:has(.burger:focus-visible) ~ .topbar-ink .burger {
+  outline-offset: 4px;
+  border-radius: 4px;
+  outline: 2px solid;
+}
+
+/* Keep header legible in light ink when the mobile menu is open */
+html.menu-open .topbar,
+html.menu-open .topbar.is-blend {
+  mix-blend-mode: normal;
+  color: var(--ink);
+  animation: none;
+}
+
+html.menu-open .topbar .topbar__logo img,
+html.menu-open .topbar.is-blend .topbar__logo img {
+  filter: none;
+}
+
+html.menu-open .topbar::before,
+html.menu-open .topbar.is-blend::before {
+  opacity: 0;
+}
+
+/* Logo */
+.topbar__logo {
+  line-height: 0;
+  display: block;
+}
+
+.topbar__logo img {
+  width: 110px;
+  height: 50px;
+  display: block;
+}
+
+/* Primary navigation */
+.topbar__nav {
+  font-size: var(--fs-body);
+  font-style: italic;
+  letter-spacing: -0.01em;
+  gap: 50px;
+  padding-top: 13px;
+  font-weight: 400;
+  line-height: 1;
+  display: flex;
+}
+
+.topbar__nav a {
+  transition: opacity var(--d-fast) var(--ease-ui);
+  position: relative;
+}
+
+.topbar__nav .f-u {
+  --u-y: 0.22em;
+  margin: -0.7em 0 -0.45em;
+  padding: 0.7em 0 0.45em;
+  display: block;
+}
+
+.f-nav__in {
+  display: inline-block;
+}
+
+.topbar__nav .f-u[aria-current="page"]::after {
+  transform-origin: 0;
+  transform: scaleX(1);
+}
+
+sup.count {
+  font-family: var(--font-mono);
+  font-style: normal;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+/* Subpage variants */
+.ew-bar {
+  position: absolute;
+}
+
+.ew-bar .topbar__nav a:not(.f-u):hover {
+  opacity: 0.7;
+}
+
+.ew-bar .topbar__nav a[aria-current]:not(.f-u)::after {
+  content: "";
+  pointer-events: none;
+  background: currentColor;
+  height: 1px;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+}
+
+.ew-bar.is-paper {
+  --f-fg: var(--black);
+  color: var(--black);
+}
+
+.ew-bar.is-paper .topbar__logo img {
+  filter: invert();
+}
+
+.bl-bar {
+  color: var(--black);
+  position: absolute;
+}
+
+.bl-bar .topbar__logo img {
+  filter: invert();
+}
+
+.bl-u::after {
+  content: "";
+  pointer-events: none;
+  transform-origin: 100%;
+  height: 1px;
+  transition: transform 0.7s var(--ease-under);
+  background: currentColor;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  transform: scaleX(0);
+}
+
+.bl-u:hover::after,
+.bl-u:focus-visible::after,
+.bl-u[aria-current="page"]::after {
+  transform-origin: 0;
+  transform: scaleX(1);
+}
+
+.bl-u:focus-visible {
+  outline: none;
+}
+
+/* Entrance reveal clipping while GSAP animates nav items in */
+html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav .f-u, .burger) {
+  overflow: clip;
+}
+
+/* Tablet / laptop breakpoint */
+@media (min-width: 810px) and (max-width: 1099.98px) {
+  .topbar__nav {
+    gap: 28px;
+  }
+}
+
+/* Burger button (hidden on desktop) */
+.burger {
+  display: none;
+}
+
+/* Mobile breakpoint */
+@media (max-width: 809.98px) {
+  .topbar {
+    --tb-top: 16px;
+    --tb-tail: 34px;
+    --tb-fade: 24px;
+    align-items: center;
+    top: 16px;
+  }
+
+  .topbar-ink__bar {
+    align-items: center;
+    top: 16px;
+  }
+
+  .topbar-ink {
+    -webkit-mask-position: -5vw calc(0.8vh + 58px + var(--hero-y, 0px));
+    mask-position: -5vw calc(0.8vh + 58px + var(--hero-y, 0px));
+    -webkit-mask-size: 110vw;
+    mask-size: 110vw;
+  }
+
+  .topbar__logo {
+    margin: -5px -8px -4px;
+    padding: 5px 8px 4px;
+  }
+
+  .topbar__logo img {
+    width: 77px;
+    height: 35px;
+  }
+
+  .topbar__nav {
+    font-size: var(--fs-small);
+    flex-wrap: wrap;
+    flex: 1 0 100%;
+    gap: 6px 18px;
+    padding-top: 12px;
+  }
+
+  .topbar:has(> .topbar__nav) {
+    flex-wrap: wrap;
+  }
+
+  .topbar__nav .f-u {
+    --u-y: calc(15px - 0.23em);
+    margin: -14px -9px -15px;
+    padding: 14px 9px 15px;
+  }
+
+  .topbar__nav .f-u::after {
+    left: 9px;
+    right: 9px;
+  }
+
+  .ew-bar .topbar__nav a[aria-current]:not(.f-u)::after {
+    bottom: -5px;
+  }
+
+  sup.count,
+  html:is(.motion, .menu-ready) .topbar__nav {
+    display: none;
+  }
+
+  html:is(.motion, .menu-ready) .burger {
+    display: block;
+  }
+
+  .burger {
+    width: 44px;
+    height: 44px;
+    color: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    background: 0 0;
+    border: 0;
+    border-radius: 4px;
+    margin-right: -10px;
+    padding: 0;
+    position: relative;
+  }
+
+  .burger__in {
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+
+  .burger__line {
+    height: 1.5px;
+    transition: rotate 0.32s var(--ease-ui), translate 0.32s var(--ease-ui) 0.16s;
+    background: currentColor;
+    border-radius: 1px;
+    position: absolute;
+    top: calc(50% - 0.75px);
+    left: 10px;
+    right: 10px;
+  }
+
+  .burger__line:first-child {
+    translate: 0 -4px;
+  }
+
+  .burger__line:last-child {
+    translate: 0 4px;
+  }
+
+  .burger[aria-expanded="true"] .burger__line {
+    transition: translate 0.24s var(--ease-ui), rotate 0.42s var(--ease-ui) 0.14s;
+    translate: 0;
+  }
+
+  .burger[aria-expanded="true"] .burger__line:first-child {
+    rotate: 45deg;
+  }
+
+  .burger[aria-expanded="true"] .burger__line:last-child {
+    rotate: -45deg;
+  }
+
+  html.motion:has(#hero) .topbar:not(.f-nav-done) .topbar__nav .f-u {
+    --u-y: 0.22em;
+    margin: -0.7em 0 -0.45em;
+    padding: 0.7em 0 0.45em;
+  }
+
+  html.motion:has(#hero) .topbar:not(.f-nav-done) .topbar__logo {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Mobile full-screen menu overlay */
+.mn {
+  --mn-in: 0.62s;
+  --mn-ease-in: var(--ease-reveal);
+  z-index: 9;
+  color: var(--ink);
+  overscroll-behavior: contain;
+  position: fixed;
+  inset: 0;
+  overflow: clip;
+}
+
+.mn[hidden] {
+  display: none;
+}
+
+.mn__wipe {
+  transition: translate var(--mn-in) var(--mn-ease-in);
+  position: absolute;
+  inset: 0 0 -80px;
+  overflow: clip;
+  translate: 0 -100%;
+  -webkit-mask: linear-gradient(#000 calc(100% - 80px), #0000);
+  mask: linear-gradient(#000 calc(100% - 80px), #0000);
+}
+
+.mn__body {
+  overscroll-behavior: contain;
+  padding: 96px var(--gutter) calc(24px + env(safe-area-inset-bottom, 0px));
+  transition: translate var(--mn-in) var(--mn-ease-in);
+  flex-direction: column;
+  display: flex;
+  position: absolute;
+  inset: 0 0 80px;
+  overflow-y: auto;
+  translate: 0 100%;
+}
+
+.mn.is-open .mn__wipe,
+.mn.is-open .mn__body {
+  translate: 0;
+}
+
+.mn__ground {
+  z-index: -1;
+  background: var(--black) url(/brand/hero-still-800.webp) 50% 0 / cover no-repeat;
+  position: absolute;
+  inset: 0;
+}
+
+.mn__nav {
+  margin-top: auto;
+}
+
+.mn__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mn__item {
+  --d: calc(0.14s + var(--i) * 55ms);
+}
+
+.mn__a {
+  font: italic 300 clamp(30px, min(14.4vw, 8.6svh), 76px) / 1 var(--font);
+  letter-spacing: -0.04em;
+  -webkit-tap-highlight-color: transparent;
+  padding: 2px 0;
+  display: block;
+}
+
+.mn__line {
+  margin: -0.3em 0 -0.1em;
+  padding: 0.3em 0 0.1em;
+  display: block;
+  overflow: clip;
+}
+
+.mn__word {
+  transition: translate 0.2s var(--ease-ui);
+  display: inline-block;
+  position: relative;
+  translate: 0 112%;
+}
+
+.mn.is-open .mn__word {
+  transition: translate 0.9s var(--mn-ease-in) var(--d);
+  translate: 0;
+}
+
+.mn__a[aria-current="page"] .mn__word::after {
+  content: "";
+  background: currentColor;
+  height: 2px;
+  position: absolute;
+  bottom: 0.02em;
+  left: 0.04em;
+  right: 0;
+}
+
+.mn__count {
+  font: normal 400 max(11px, 0.27em) / 1 var(--font);
+  letter-spacing: 0;
+  opacity: 0.75;
+  margin-left: 0.18em;
+  top: -1.75em;
+}
+
+.mn__t {
+  white-space: pre;
+}
+
+.mn__c {
+  align-items: baseline;
+  display: inline-grid;
+}
+
+.mn__b,
+.mn__k {
+  grid-area: 1 / 1;
+}
+
+.mn__k {
+  width: 0;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-synthesis: none;
+  letter-spacing: 0;
+  opacity: 0;
+  justify-content: center;
+  justify-self: center;
+  font-weight: 400;
+  display: flex;
+}
+
+.mn.is-open .mn__k {
+  animation: mn-flash 0.16s steps(1, end) calc(var(--d) + 0.3s + var(--j) * 45ms);
+}
+
+.mn.is-open .mn__b {
+  animation: mn-hide 0.16s steps(1, end) calc(var(--d) + 0.3s + var(--j) * 45ms);
+}
+
+@keyframes mn-flash {
+  0% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes mn-hide {
+  0% {
+    opacity: 0;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.mn__foot {
+  font-size: var(--fs-small);
+  opacity: 0;
+  transition: opacity 0.2s var(--ease-ui), translate 0.2s var(--ease-ui);
+  justify-items: start;
+  gap: 2px;
+  margin-top: clamp(28px, 6svh, 56px);
+  line-height: 1.35;
+  display: grid;
+  translate: 0 12px;
+}
+
+.mn.is-open .mn__foot {
+  opacity: 1;
+  transition: opacity 0.6s var(--ease-ui) 0.55s,
+    translate 0.8s var(--mn-ease-in) 0.55s;
+  translate: 0;
+}
+
+.mn__status {
+  margin: 0;
+}
+
+.mn__dot {
+  vertical-align: 0.08em;
+  background: currentColor;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  margin-right: 9px;
+  display: inline-block;
+}
+
+.mn__mail {
+  text-underline-offset: 0.22em;
+  margin: -12px 0;
+  padding: 12px 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+html.menu-open {
+  overflow: hidden;
+}
+
+html.menu-open .ck {
+  visibility: hidden;
+}
+
+.mn.is-closing {
+  --mn-in: 0.42s;
+  --mn-ease-in: cubic-bezier(0.6, 0, 0.3, 1);
+}
+
+.mn.is-closing .mn__wipe,
+.mn.is-closing .mn__body {
+  transition-delay: 40ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .burger__line,
+  .burger[aria-expanded="true"] .burger__line,
+  .bl-u::after {
+    transition: none;
+  }
+
+  .mn,
+  .mn.is-closing {
+    opacity: 0;
+    transition: opacity 0.2s linear;
+  }
+
+  .mn.is-open {
+    opacity: 1;
+  }
+
+  .mn :is(.mn__wipe, .mn__body, .mn__word, .mn__foot),
+  .mn:is(.is-open, .is-closing) :is(.mn__wipe, .mn__body, .mn__word, .mn__foot) {
+    opacity: 1;
+    transition: none;
+    translate: none;
+  }
+
+  .mn__wipe {
+    -webkit-mask: none;
+    mask: none;
+  }
+
+  .mn.is-open .mn__k,
+  .mn.is-open .mn__b {
+    animation: none;
+  }
+}
