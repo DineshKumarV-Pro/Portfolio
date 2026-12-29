@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Captured third-party reference evidence & raw assets:
+    "reference-evidence/**",
+    "original-assets/**",
   ]),
 ]);
 

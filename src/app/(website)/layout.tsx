@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/layout/footer";
 import { SiteHeader } from "@/components/layout/header";
+import { SmoothScroll } from "@/interactions/scroll";
 
 export default function WebsiteLayout({
   children,
@@ -14,6 +15,7 @@ export default function WebsiteLayout({
         {children}
       </main>
       <SiteFooter />
+      <SmoothScroll />
     </>
   );
 }

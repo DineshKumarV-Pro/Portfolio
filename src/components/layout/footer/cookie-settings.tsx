@@ -1,11 +1,15 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  CONSENT_COOKIE_NAME,
+  CONSENT_OPEN_EVENT,
+} from "@/data/constants/consent";
 import "./cookie-settings.css";
 
 type ConsentState = "granted" | "denied" | null;
 
-const COOKIE_NAME = "melon_consent";
+const COOKIE_NAME = CONSENT_COOKIE_NAME;
 
 function readConsent(): ConsentState {
   if (typeof document === "undefined") return null;
@@ -33,26 +37,34 @@ export function CookieSettingsButton() {
   const [status, setStatus] = useState("");
   const dialogRef = useRef<HTMLDivElement | null>(null);
   const triggerRef = useRef<HTMLButtonElement | null>(null);
+  const returnFocusRef = useRef<HTMLElement | null>(null);
 
-  const openDialog = () => {
+  const openDialog = useCallback((returnTo?: HTMLElement | null) => {
+    returnFocusRef.current = returnTo ?? triggerRef.current;
     setChoice(readConsent());
     setOpen(true);
     requestAnimationFrame(() => {
       setEntered(true);
       dialogRef.current?.focus();
     });
-  };
+  }, []);
 
-  const closeDialog = () => {
+  const restoreFocus = useCallback(() => {
+    const target = returnFocusRef.current ?? triggerRef.current;
+    returnFocusRef.current = null;
+    target?.focus();
+  }, []);
+
+  const closeDialog = useCallback(() => {
     setEntered(false);
     const reduced =
       typeof window !== "undefined" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
       setOpen(false);
-      triggerRef.current?.focus();
+      restoreFocus();
     }
-  };
+  }, [restoreFocus]);
 
   const choose = (val: "granted" | "denied") => {
     writeConsent(val);
@@ -62,13 +74,22 @@ export function CookieSettingsButton() {
   };
 
   useEffect(() => {
+    const onOpen = (e: Event) => {
+      const detail = (e as CustomEvent<unknown>).detail;
+      openDialog(detail instanceof HTMLElement ? detail : null);
+    };
+    window.addEventListener(CONSENT_OPEN_EVENT, onOpen);
+    return () => window.removeEventListener(CONSENT_OPEN_EVENT, onOpen);
+  }, [openDialog]);
+
+  useEffect(() => {
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") closeDialog();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [open]);
+  }, [open, closeDialog]);
 
   return (
     <>
@@ -76,7 +97,7 @@ export function CookieSettingsButton() {
         ref={triggerRef}
         type="button"
         className="f-u f-foot__btn"
-        onClick={openDialog}
+        onClick={() => openDialog(triggerRef.current)}
       >
         Cookie settings
       </button>
@@ -101,7 +122,7 @@ export function CookieSettingsButton() {
               !entered
             ) {
               setOpen(false);
-              triggerRef.current?.focus();
+              restoreFocus();
             }
           }}
         >

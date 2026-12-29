@@ -2,15 +2,10 @@ import "./header.css";
 
 export { SiteHeader } from "./site-header";
 export type { SiteHeaderProps } from "./site-header";
-export {
-  HEADER_COPY,
-  isNavItemActive,
-  resolveHeaderLocale,
-  resolveHeaderVariant,
-} from "./header-data";
+export { isNavItemActive, resolveHeaderVariant } from "./header-utils";
+export { HEADER_COPY } from "@/data/navigation/header-data";
 export type {
-  HeaderLocale,
-  HeaderLocaleConfig,
+  HeaderConfig,
   HeaderNavItem,
   HeaderVariant,
-} from "./header-data";
+} from "@/data/navigation/header-data";

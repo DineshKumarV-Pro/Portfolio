@@ -4,8 +4,8 @@ import {
   FOOTER_NOW,
   FOOTER_SERVICES,
   FOOTER_SOCIALS,
-} from "./footer-data";
-import { LiveClock } from "@/features/home/live-clock";
+} from "@/data/navigation/footer-data";
+import { LiveClock } from "@/components/shared/live-clock";
 
 export function SiteFooter() {
   return (
@@ -140,12 +140,7 @@ export function SiteFooter() {
           <ul>
             {FOOTER_LEGAL.map((item) => (
               <li key={item.href}>
-                <a
-                  className="f-u"
-                  href={item.href}
-                  lang={item.lang}
-                  hrefLang={item.hrefLang}
-                >
+                <a className="f-u" href={item.href}>
                   {item.label}
                 </a>
               </li>

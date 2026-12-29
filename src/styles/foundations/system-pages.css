@@ -1,0 +1,326 @@
+/* Shared layout and typography styles for utility and system experiences:
+ * /thank-you, /maintenance, not-found.tsx, error.tsx, and loading.tsx.
+ * Built solely from existing design tokens in src/app/globals.css.
+ */
+
+.sys-page {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 4vw, 48px) var(--gutter);
+  background: var(--black);
+  color: var(--white);
+  position: relative;
+  overflow-x: clip;
+}
+
+.sys-page--in-layout {
+  min-height: calc(100svh - 120px);
+  padding-top: clamp(128px, 16svh, 196px);
+  padding-bottom: clamp(72px, 10svh, 128px);
+}
+
+.sys-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.sys-logo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.sys-logo img {
+  height: auto;
+  width: clamp(88px, 8vw, 114px);
+}
+
+.sys-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 12px / 1 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: oklch(from var(--white) l c h / 0.7);
+}
+
+.sys-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--red);
+  flex-shrink: 0;
+}
+
+.sys-dot--pulse {
+  animation: sys-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes sys-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.85);
+  }
+}
+
+.sys-main {
+  width: 100%;
+  max-width: 1120px;
+  margin-block: clamp(48px, 9svh, 112px);
+}
+
+.sys-code {
+  font: 400 clamp(5.5rem, 19vw, 16rem) / 0.84 var(--font-display);
+  letter-spacing: -0.02em;
+  color: var(--red);
+  margin: 0 0 clamp(16px, 2.5vw, 28px);
+  user-select: none;
+}
+
+.sys-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 12px / 1.2 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: oklch(from var(--white) l c h / 0.62);
+  margin: 0 0 clamp(18px, 2.6vw, 28px);
+}
+
+.sys-title {
+  font: 300 clamp(2.75rem, 7.2vw, 7rem) / 0.92 var(--font);
+  letter-spacing: -0.045em;
+  color: var(--white);
+  max-width: 15ch;
+  margin: 0;
+}
+
+.sys-lead {
+  font: 400 clamp(1.0625rem, 1.45vw, 1.375rem) / 1.5 var(--font);
+  letter-spacing: -0.01em;
+  color: oklch(from var(--white) l c h / 0.78);
+  max-width: 58ch;
+  margin: clamp(22px, 3vw, 34px) 0 0;
+}
+
+.sys-note {
+  margin: clamp(24px, 3vw, 32px) 0 0;
+  padding: 16px 20px;
+  border-left: 2px solid var(--red);
+  background: oklch(from var(--white) l c h / 0.04);
+  color: oklch(from var(--white) l c h / 0.86);
+  font: 400 15px / 1.55 var(--font);
+  max-width: 60ch;
+}
+
+.sys-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: clamp(32px, 4.5vw, 48px);
+}
+
+.sys-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  border: 1px solid var(--white);
+  background: var(--white);
+  color: var(--black);
+  font: 500 15px / 1 var(--font);
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition:
+    background-color 0.28s var(--ease-ui),
+    color 0.28s var(--ease-ui),
+    border-color 0.28s var(--ease-ui),
+    transform 0.28s var(--ease-ui);
+}
+
+.sys-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  fill: none;
+  transition: transform 0.28s var(--ease-ui);
+}
+
+@media (hover: hover) {
+  .sys-btn:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--white);
+  }
+
+  .sys-btn:hover svg {
+    transform: translateX(3px);
+  }
+}
+
+.sys-btn:active {
+  transform: scale(0.985);
+}
+
+.sys-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 400 15px / 1.2 var(--font);
+  color: oklch(from var(--white) l c h / 0.85);
+  transition: color 0.2s var(--ease-ui);
+}
+
+@media (hover: hover) {
+  .sys-link:hover {
+    color: var(--white);
+  }
+}
+
+.sys-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px var(--f-gap);
+  margin: clamp(44px, 6svh, 72px) 0 0;
+  padding-top: 24px;
+  border-top: 1px solid oklch(from var(--white) l c h / 0.16);
+  max-width: 920px;
+}
+
+.sys-meta__item dt {
+  font: 400 12px / 1.2 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: oklch(from var(--white) l c h / 0.5);
+  margin: 0 0 8px;
+}
+
+.sys-meta__item dd {
+  font: 400 15px / 1.4 var(--font);
+  color: var(--white);
+  margin: 0;
+}
+
+.sys-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-top: 24px;
+  border-top: 1px solid oklch(from var(--white) l c h / 0.14);
+  font: 400 13px / 1.4 var(--font-mono);
+  color: oklch(from var(--white) l c h / 0.55);
+}
+
+.sys-foot__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+}
+
+.sys-foot__links a {
+  color: oklch(from var(--white) l c h / 0.72);
+  transition: color 0.2s var(--ease-ui);
+}
+
+@media (hover: hover) {
+  .sys-foot__links a:hover {
+    color: var(--white);
+  }
+}
+
+/* Minimal non-blocking top route-loading bar (never duplicates full initial Preloader) */
+.sys-loading {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 90;
+  pointer-events: none;
+  background: oklch(from var(--white) l c h / 0.08);
+  overflow: hidden;
+}
+
+.sys-loading__bar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--red);
+  transform-origin: 0 50%;
+  animation: sys-load-sweep 1.25s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes sys-load-sweep {
+  0% {
+    transform: translateX(-100%) scaleX(0.35);
+  }
+  50% {
+    transform: translateX(0%) scaleX(0.6);
+  }
+  100% {
+    transform: translateX(100%) scaleX(0.35);
+  }
+}
+
+@media (max-width: 809.98px) {
+  .sys-page {
+    padding: 24px var(--gutter);
+  }
+
+  .sys-page--in-layout {
+    min-height: calc(100svh - 88px);
+    padding-top: clamp(104px, 14svh, 140px);
+    padding-bottom: 56px;
+  }
+
+  .sys-title {
+    font-size: clamp(2.4rem, 12vw, 3.75rem);
+  }
+
+  .sys-meta {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .sys-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sys-dot--pulse,
+  .sys-loading__bar {
+    animation: none;
+  }
+
+  .sys-loading__bar {
+    transform: scaleX(1);
+    opacity: 0.7;
+  }
+
+  .sys-btn,
+  .sys-btn svg,
+  .sys-link,
+  .sys-foot__links a {
+    transition: none;
+  }
+}

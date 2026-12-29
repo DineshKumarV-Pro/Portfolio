@@ -7,32 +7,26 @@ import { useRef } from "react";
 import {
   HEADER_COPY,
   HOME_LOGO_ARIA_LABEL,
-  isNavItemActive,
-  resolveHeaderLocale,
-  resolveHeaderVariant,
-  type HeaderLocale,
   type HeaderVariant,
-} from "./header-data";
+} from "@/data/navigation/header-data";
+import { isNavItemActive, resolveHeaderVariant } from "./header-utils";
 import { HeaderEffects } from "./header-effects";
 import { MobileMenu } from "./mobile-menu";
 
 export interface SiteHeaderProps {
   variant?: HeaderVariant;
-  locale?: HeaderLocale;
   showInkOverlay?: boolean;
 }
 
 export function SiteHeader({
   variant: variantProp,
-  locale: localeProp,
   showInkOverlay = true,
 }: SiteHeaderProps) {
   const pathname = usePathname() || "/";
   const headerRef = useRef<HTMLElement>(null);
 
-  const locale = localeProp ?? resolveHeaderLocale(pathname);
   const variant = variantProp ?? resolveHeaderVariant(pathname);
-  const copy = HEADER_COPY[locale];
+  const copy = HEADER_COPY;
 
   const isHome = variant === "home";
   const isBlog = variant === "blog";
@@ -79,8 +73,6 @@ export function SiteHeader({
                 key={item.href}
                 className={linkClassName}
                 href={item.href}
-                lang={item.lang}
-                hrefLang={item.lang}
                 aria-current={active ? "page" : undefined}
               >
                 <span className="f-nav__in">
@@ -96,7 +88,6 @@ export function SiteHeader({
 
         <MobileMenu
           items={copy.items}
-          locale={locale}
           navAriaLabel={copy.navAriaLabel}
           buttonLabel={copy.menuButtonLabel}
           availability={copy.availability}

@@ -12,8 +12,8 @@ import {
   useSyncExternalStore,
 } from "react";
 import { createPortal } from "react-dom";
-import type { HeaderLocale, HeaderNavItem } from "./header-data";
-import { isNavItemActive } from "./header-data";
+import type { HeaderNavItem } from "@/data/navigation/header-data";
+import { isNavItemActive } from "./header-utils";
 
 const MOBILE_MEDIA = "(max-width: 809.98px)";
 const FOCUSABLE_SELECTOR = "a[href], button:not([disabled])";
@@ -21,7 +21,6 @@ const emptySubscribe = () => () => {};
 
 interface MobileMenuProps {
   items: readonly HeaderNavItem[];
-  locale: HeaderLocale;
   navAriaLabel: string;
   buttonLabel: string;
   availability: string;
@@ -30,7 +29,6 @@ interface MobileMenuProps {
 
 export function MobileMenu({
   items,
-  locale,
   navAriaLabel,
   buttonLabel,
   availability,
@@ -215,11 +213,7 @@ export function MobileMenu({
             <div className="mn__wipe">
               <div className="mn__body" data-lenis-prevent="">
                 <div className="mn__ground" aria-hidden="true" />
-                <nav
-                  className="mn__nav"
-                  aria-label={navAriaLabel}
-                  lang={locale === "pl" ? "pl" : undefined}
-                >
+                <nav className="mn__nav" aria-label={navAriaLabel}>
                   <ul className="mn__list">
                     {items.map((item, itemIndex) => {
                       const active = isNavItemActive(pathname, item.href);
@@ -232,8 +226,6 @@ export function MobileMenu({
                           <Link
                             className="mn__a"
                             href={item.href}
-                            lang={item.lang}
-                            hrefLang={item.lang}
                             aria-current={active ? "page" : undefined}
                             onClick={() => closeMenu()}
                           >
@@ -263,10 +255,7 @@ export function MobileMenu({
                     })}
                   </ul>
                 </nav>
-                <div
-                  className="mn__foot"
-                  lang={locale === "pl" ? "en" : undefined}
-                >
+                <div className="mn__foot">
                   <p className="mn__status">
                     <span className="mn__dot" aria-hidden="true" />
                     {availability}

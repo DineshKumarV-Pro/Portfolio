@@ -1,12 +1,8 @@
 "use client";
 
-import { useGSAP } from "@gsap/react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { gsap, ScrollTrigger, useGSAP } from "@/animations/gsap/config";
 import type { RefObject } from "react";
 import { useEffect } from "react";
-
-gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 // Exact original scroll-hide constants from 43afc0d5e047b899-36wl3hzfvsw2e.js
 const NAV_HIDE = { px: 96, dur: 0.3, after: 80, up: 24, down: 4 } as const;

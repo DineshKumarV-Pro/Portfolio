@@ -1,11 +1,9 @@
 "use client";
 
-import gsap from "gsap";
-import { CustomEase } from "gsap/CustomEase";
-import { SplitText } from "gsap/SplitText";
+import { gsap } from "@/animations/gsap/config";
+import { CustomEase } from "@/animations/gsap/custom-ease";
+import { SplitText } from "@/animations/gsap/split-text";
 import { useLayoutEffect, useRef, useState } from "react";
-
-gsap.registerPlugin(CustomEase, SplitText);
 
 // Exact original custom bezier from 5fdf28c9844e15a0-3lv0d3flagadn.js
 CustomEase.create("hesitate", "0.65,0.01,0.05,0.99");

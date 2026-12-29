@@ -6,7 +6,6 @@ import {
   HomeHeadingEffects,
   InsightsSection,
   LatestWorkSection,
-  SmoothScroll,
   TestimonialsSection,
   ToneEffects,
 } from "@/features/home";
@@ -25,7 +24,6 @@ export default function HomePage() {
         <TestimonialsSection />
         <HomeHeadingEffects />
       </div>
-      <SmoothScroll />
       <ToneEffects />
     </>
   );

@@ -6,4 +6,4 @@ export {
   FOOTER_NOW,
   FOOTER_SERVICES,
   FOOTER_SOCIALS,
-} from "./footer-data";
+} from "@/data/navigation/footer-data";
