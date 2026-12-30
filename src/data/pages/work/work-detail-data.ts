@@ -132,9 +132,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "mastercard-music",
     "seo": {
-      "title": "Mastercard Music campaign web app design — melon studio",
+      "title": "Mastercard Music campaign web app design — Dinesh Kumar",
       "description": "Campaign web app for Mastercard Music, with Assembly: contest sign-up, a listening-based ranking and the ticket flow, designed end to end.",
-      "canonical": "https://melon.studio/work/mastercard-music"
+      "canonical": "https://Dinesh.Kumar/work/mastercard-music"
     },
     "theme": {
       "a": {
@@ -423,9 +423,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "allaces-games",
     "seo": {
-      "title": "All Aces Games: brand identity & website — melon studio",
+      "title": "All Aces Games: brand identity & website — Dinesh Kumar",
       "description": "Brand identity, website and social templates for All Aces Games, a mobile games publisher renamed from NovaSphere. Branding and web design case study.",
-      "canonical": "https://melon.studio/work/allaces-games"
+      "canonical": "https://Dinesh.Kumar/work/allaces-games"
     },
     "theme": {
       "a": {
@@ -437,7 +437,7 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
         "fg": "oklch(27.1% 0.0714 135.04)"
       }
     },
-    "description": "All Aces Games acquires, publishes and scales proven mobile games. After its rename from NovaSphere I designed the brand from the logo up, then the website and the social templates, so a pitch to studio founders looks as bright as the games themselves.",
+    "description": "All Aces Games acquires, publishes and scales proven mobile games. After its rename from NovaSphere I designed the brand from the logo up, then the website and the social templates, so a pitch to Kumar founders looks as bright as the games themselves.",
     "meta": [
       {
         "label": "Role",
@@ -484,7 +484,7 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
         "paragraphs": [
           {
             "lede": true,
-            "text": "All Aces Games, formerly NovaSphere, takes on proven mobile games and scales them with capital, user acquisition, live operations and data. Its portfolio includes Airport BillionAir Idle Tycoon, Idle Pet Shelter, Disaster Town Tycoon and Potions & Spells. The new name needed a whole identity: a logo and a brandbook, a website that explains the model to studio founders and uses the games as the proof, and templates for the social channels."
+            "text": "All Aces Games, formerly NovaSphere, takes on proven mobile games and scales them with capital, user acquisition, live operations and data. Its portfolio includes Airport BillionAir Idle Tycoon, Idle Pet Shelter, Disaster Town Tycoon and Potions & Spells. The new name needed a whole identity: a logo and a brandbook, a website that explains the model to Kumar founders and uses the games as the proof, and templates for the social channels."
           }
         ]
       },
@@ -508,7 +508,7 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
         "paragraphs": [
           {
             "lede": true,
-            "text": "The people who matter most are studio founders deciding whether to hand over their game, so they need a clear deal and evidence. The products, though, are bright cartoon games. A sober corporate brand would hide the best argument, and a game trailer would bury the offer. The identity and the site had to keep both in view on every page."
+            "text": "The people who matter most are Kumar founders deciding whether to hand over their game, so they need a clear deal and evidence. The products, though, are bright cartoon games. A sober corporate brand would hide the best argument, and a game trailer would bury the offer. The identity and the site had to keep both in view on every page."
           }
         ]
       },
@@ -526,11 +526,11 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
           },
           {
             "src": "/media/story/allaces-games/story/3/value/items/1/src.webp",
-            "alt": "Game page — Airport BillionAir Idle Tycoon on desktop and phone, with studio, acquisition year and status under the intro",
+            "alt": "Game page — Airport BillionAir Idle Tycoon on desktop and phone, with Kumar, acquisition year and status under the intro",
             "width": 1300,
             "height": 1625,
             "aspectRatio": "1300 / 1625",
-            "caption": "Game page — Airport BillionAir Idle Tycoon on desktop and phone, with studio, acquisition year and status under the intro",
+            "caption": "Game page — Airport BillionAir Idle Tycoon on desktop and phone, with Kumar, acquisition year and status under the intro",
             "isThird": false
           }
         ]
@@ -622,7 +622,7 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
             "detail": "Home, Games, game pages, Publish, Sell, About, Careers, Blog, Contact, each designed for desktop and mobile"
           },
           {
-            "term": "Studio routes",
+            "term": "Kumar routes",
             "detail": "Publish game and Sell your game, each with its own form"
           },
           {
@@ -716,7 +716,7 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
         "paragraphs": [
           {
             "lede": true,
-            "text": "One identity now runs from the logo to the live site at allaces.games and the social feeds. Studios reach the two deal routes from any page, every game has its own page, and a new title slots into the same frame, portfolio row and post template without a new layout."
+            "text": "One identity now runs from the logo to the live site at allaces.games and the social feeds. Kumars reach the two deal routes from any page, every game has its own page, and a new title slots into the same frame, portfolio row and post template without a new layout."
           }
         ]
       }
@@ -742,9 +742,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "onedynamics",
     "seo": {
-      "title": "oneDynamics: Microsoft partner B2B website — melon studio",
+      "title": "oneDynamics: Microsoft partner B2B website — Dinesh Kumar",
       "description": "B2B website for oneDynamics, a Microsoft Dynamics 365 partner, designed with zu.agency: information architecture that maps a broad technical offer.",
-      "canonical": "https://melon.studio/work/onedynamics"
+      "canonical": "https://Dinesh.Kumar/work/onedynamics"
     },
     "theme": {
       "a": {
@@ -1059,9 +1059,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "sawicki-legal",
     "seo": {
-      "title": "Sawicki Legal: law firm website design — melon studio",
+      "title": "Sawicki Legal: law firm website design — Dinesh Kumar",
       "description": "Website for Sawicki Legal, a business law firm in Łódź, designed with zu.agency around client situations, with a free consultation one click away.",
-      "canonical": "https://melon.studio/work/sawicki-legal"
+      "canonical": "https://Dinesh.Kumar/work/sawicki-legal"
     },
     "theme": {
       "a": {
@@ -1384,9 +1384,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "huuuge-games",
     "seo": {
-      "title": "Huuuge Games corporate website design — melon studio",
+      "title": "Huuuge Games corporate website design — Dinesh Kumar",
       "description": "Corporate website for Huuuge Games, the social casino publisher, designed with WMC and Webmetric: playful game worlds and a clear company story.",
-      "canonical": "https://melon.studio/work/huuuge-games"
+      "canonical": "https://Dinesh.Kumar/work/huuuge-games"
     },
     "theme": {
       "a": {
@@ -1493,11 +1493,11 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
           },
           {
             "src": "/media/story/huuuge-games/story/3/value/items/1/src.webp",
-            "alt": "Company — We are Huuuge, the red line and the studio map with mission and vision",
+            "alt": "Company — We are Huuuge, the red line and the Kumar map with mission and vision",
             "width": 1300,
             "height": 1625,
             "aspectRatio": "1300 / 1625",
-            "caption": "Company — We are Huuuge, the red line and the studio map with mission and vision",
+            "caption": "Company — We are Huuuge, the red line and the Kumar map with mission and vision",
             "isThird": false
           }
         ]
@@ -1709,9 +1709,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "ipg-interact",
     "seo": {
-      "title": "Interact: SaaS media planning redesign concept (IPG) — melon studio",
+      "title": "Interact: SaaS media planning redesign concept (IPG) — Dinesh Kumar",
       "description": "SaaS redesign concept for IPG’s Interact media planning platform: AI assistant home, Budget Optimizer, navigation and a dark/light design system.",
-      "canonical": "https://melon.studio/work/ipg-interact"
+      "canonical": "https://Dinesh.Kumar/work/ipg-interact"
     },
     "theme": {
       "a": {
@@ -2025,9 +2025,9 @@ export const WORK_DETAIL_RECORDS: readonly WorkDetailRecord[] = [
   {
     "slug": "hipromine",
     "seo": {
-      "title": "HiProMine: B2B home page & mega menu design — melon studio",
+      "title": "HiProMine: B2B home page & mega menu design — Dinesh Kumar",
       "description": "Home page and mega menu for HiProMine, an insect protein producer, on Brandma’s identity: buyers find products by the animal being fed.",
-      "canonical": "https://melon.studio/work/hipromine"
+      "canonical": "https://Dinesh.Kumar/work/hipromine"
     },
     "theme": {
       "a": {

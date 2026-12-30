@@ -20,7 +20,7 @@ export function ThankYouPageView() {
 
         <p className="sys-lead">
           This page is the confirmation step after sharing a project brief with
-          melon studio. Once your message is received, I review the details and
+          Dinesh Kumar. Once your message is received, I review the details and
           reply personally within one working day.
         </p>
 
@@ -69,7 +69,7 @@ export function ThankYouPageView() {
             <dd>Within one working day</dd>
           </div>
           <div className="sys-meta__item">
-            <dt>Studio</dt>
+            <dt>Kumar</dt>
             <dd>Poznań, Poland (CET/CEST)</dd>
           </div>
         </dl>

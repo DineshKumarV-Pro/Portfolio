@@ -88,7 +88,7 @@ export function AboutPageView() {
               apps, and websites - down to the details that make them click.
             </p>
             <p data-pr="lines">
-              melon studio is the one-person design studio of Piotr Brzeziński,
+              Dinesh Kumar is the one-person design Kumar of Piotr Brzeziński,
               a product designer and design engineer based in Poznań, Poland. It
               designs SaaS products, web and mobile apps, design systems and
               websites for startups and SaaS teams, and builds websites in
@@ -237,8 +237,8 @@ export function AboutPageView() {
             <div data-pr="el">
               <dt>Write</dt>
               <dd>
-                <a className="f-u" href="mailto:hello@melon.studio">
-                  hello@melon.studio
+                <a className="f-u" href="mailto:hello@Dinesh.Kumar">
+                  hello@Dinesh.Kumar
                 </a>
               </dd>
             </div>
@@ -246,12 +246,12 @@ export function AboutPageView() {
         </div>
       </section>
 
-      {/* 7. melon studio in brief */}
+      {/* 7. Dinesh Kumar in brief */}
       <section className="ab-sec f-grid sv-faq" aria-labelledby="ab-brief">
         <div className="ab-wide" data-pg="true" data-ab-reveal="">
           <header className="ab-head">
             <h2 className="f-title ab-title2" id="ab-brief" data-pr="lines">
-              melon studio in brief
+              Dinesh Kumar in brief
             </h2>
           </header>
           <dl className="sv-faq__list">
@@ -318,12 +318,12 @@ export function AboutPageView() {
         </div>
       </section>
 
-      {/* 10. Questions about melon studio */}
+      {/* 10. Questions about Dinesh Kumar */}
       <section className="ab-sec f-grid sv-faq" aria-labelledby="ab-faq">
         <div className="ab-wide" data-pg="true" data-ab-reveal="">
           <header className="ab-head">
             <h2 className="f-title ab-title2" id="ab-faq" data-pr="lines">
-              Questions about melon studio
+              Questions about Dinesh Kumar
             </h2>
           </header>
           <dl className="sv-faq__list">

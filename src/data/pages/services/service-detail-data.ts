@@ -124,9 +124,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "saas-product-design": {
     "slug": "saas-product-design",
     "meta": {
-      "title": "SaaS product design for funded startups — melon studio",
+      "title": "SaaS product design for funded startups — Dinesh Kumar",
       "description": "Onboarding, dashboards and core workflows for B2B SaaS, designed and prototyped in code with your engineers. From $8,000 for a 2–4 week sprint.",
-      "canonical": "https://melon.studio/services/saas-product-design"
+      "canonical": "https://Dinesh.Kumar/services/saas-product-design"
     },
     "hero": {
       "title": "SaaS Product Design",
@@ -419,9 +419,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "web-design": {
     "slug": "web-design",
     "meta": {
-      "title": "Startup website design & Next.js build — melon studio",
+      "title": "Startup website design & Next.js build — Dinesh Kumar",
       "description": "A marketing site that shows your product, designed and built in Next.js by one person, with a CMS your team can run. From $10,000, 4–8 weeks.",
-      "canonical": "https://melon.studio/services/web-design"
+      "canonical": "https://Dinesh.Kumar/services/web-design"
     },
     "hero": {
       "title": "Website Design",
@@ -657,9 +657,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "design-for-agencies": {
     "slug": "design-for-agencies",
     "meta": {
-      "title": "White-label UX/UI design for agencies — melon studio",
+      "title": "White-label UX/UI design for agencies — Dinesh Kumar",
       "description": "UX/UI and web design for agencies, white-label or inside your team. Projects with Assembly, WMC, zu.agency and Brandma.",
-      "canonical": "https://melon.studio/services/design-for-agencies"
+      "canonical": "https://Dinesh.Kumar/services/design-for-agencies"
     },
     "hero": {
       "title": "Design Partner for Agencies",
@@ -886,9 +886,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "audit": {
     "slug": "audit",
     "meta": {
-      "title": "UX and website audit, fixed price $3,000 — melon studio",
+      "title": "UX and website audit, fixed price $3,000 — Dinesh Kumar",
       "description": "A one-week audit of your SaaS product or website: UX and conversion, WCAG 2.2 AA accessibility, performance. Prioritized report and a call. Fixed $3,000.",
-      "canonical": "https://melon.studio/services/audit"
+      "canonical": "https://Dinesh.Kumar/services/audit"
     },
     "hero": {
       "title": "Website & Product Audit",
@@ -1124,9 +1124,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "product-design-sprint": {
     "slug": "product-design-sprint",
     "meta": {
-      "title": "Product design sprint: fixed price, 2–4 weeks — melon studio",
+      "title": "Product design sprint: fixed price, 2–4 weeks — Dinesh Kumar",
       "description": "One flow of your SaaS product, from the problem to a tested prototype ready for your developers. A fixed fee in writing, from $8,000 for 2–4 weeks.",
-      "canonical": "https://melon.studio/services/product-design-sprint"
+      "canonical": "https://Dinesh.Kumar/services/product-design-sprint"
     },
     "hero": {
       "title": "Product Design Sprint",
@@ -1431,9 +1431,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "fractional-product-designer": {
     "slug": "fractional-product-designer",
     "meta": {
-      "title": "Fractional product designer who codes — melon studio",
+      "title": "Fractional product designer who codes — Dinesh Kumar",
       "description": "A senior product designer and design engineer on reserved days: 6, 10 or 14 a month, from $3,200. Figma and Next.js code. Stop with a month",
-      "canonical": "https://melon.studio/services/fractional-product-designer"
+      "canonical": "https://Dinesh.Kumar/services/fractional-product-designer"
     },
     "hero": {
       "title": "Fractional Product Designer",
@@ -1784,9 +1784,9 @@ export const SERVICE_DETAILS: Record<ServiceDetailSlug, ServiceDetailData> = {
   "design-systems": {
     "slug": "design-systems",
     "meta": {
-      "title": "Design systems for SaaS: Figma, tokens, code — melon studio",
+      "title": "Design systems for SaaS: Figma, tokens, code — Dinesh Kumar",
       "description": "Design systems in Figma and code, ready for AI agents. Audit $3,000, rebuild from $8,000, new system from $14,000. Proof: 55,922 Figma layers to 4,105.",
-      "canonical": "https://melon.studio/services/design-systems"
+      "canonical": "https://Dinesh.Kumar/services/design-systems"
     },
     "hero": {
       "title": "Design Systems",

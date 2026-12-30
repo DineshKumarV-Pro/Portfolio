@@ -3,14 +3,14 @@ import { SITE_METADATA } from "@/data/metadata/site-metadata";
 import { WorkPageView } from "@/features/work";
 
 export const metadata: Metadata = {
-  title: "Website, app & SaaS design case studies — melon studio",
+  title: "Website, app & SaaS design case studies — Dinesh Kumar",
   description:
     "Case studies in SaaS product design, web apps and Next.js websites: Mastercard, Huuuge Games, IPG Mediabrands, All Aces Games and agency partners.",
   alternates: {
     canonical: `${SITE_METADATA.url}/work`,
   },
   openGraph: {
-    title: "Website, app & SaaS design case studies — melon studio",
+    title: "Website, app & SaaS design case studies — Dinesh Kumar",
     description:
       "Case studies in SaaS product design, web apps and Next.js websites: Mastercard, Huuuge Games, IPG Mediabrands, All Aces Games and agency partners.",
     url: `${SITE_METADATA.url}/work`,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website, app & SaaS design case studies — melon studio",
+    title: "Website, app & SaaS design case studies — Dinesh Kumar",
     description:
       "Case studies in SaaS product design, web apps and Next.js websites: Mastercard, Huuuge Games, IPG Mediabrands, All Aces Games and agency partners.",
   },

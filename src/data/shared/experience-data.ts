@@ -29,11 +29,11 @@ export const EXPERIENCE_ROLES: readonly ExperienceRole[] = [
     alt: "Froggly logo",
   },
   {
-    company: "GPD Agency & Film Studio",
+    company: "GPD Agency & Film Kumar",
     role: "Senior Graphic Designer & UX/UI Designer",
     years: "2018 – 2023",
     tile: "/media/home/experience/roles/3/tile.png",
-    alt: "GPD Agency & Film Studio logo",
+    alt: "GPD Agency & Film Kumar logo",
   },
   {
     company: "Pit Bull West Coast",

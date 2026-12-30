@@ -1,5 +1,5 @@
 /**
- * Exact port of Melon Studio's `type-swap` (`ts-locked`) character/word splitting
+ * Exact port of Dinesh Kumar's `type-swap` (`ts-locked`) character/word splitting
  * and width-locking utility (reference-evidence/05-JAVASCRIPT/bundles/43afc0d5e047b899-36wl3hzfvsw2e.js).
  *
  * Splits text nodes into `.ts-w` (word) and `.ts-c` (character) spans, measures each

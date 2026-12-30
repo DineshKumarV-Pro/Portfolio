@@ -13,7 +13,7 @@ interface InsightsDetailEffectsProps {
   nextHref: string | null;
 }
 
-const HANDOFF_DIR_KEY = "melon_article_handoff";
+const HANDOFF_DIR_KEY = "Dinesh_article_handoff";
 
 const THEME_BAND = {
   at: 2,

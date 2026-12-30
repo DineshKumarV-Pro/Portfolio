@@ -14,8 +14,8 @@ export type ContactFieldName = keyof ContactFormValues;
 export type ContactErrorCode = "required" | "short" | "long" | "email";
 export type ContactErrors = Partial<Record<ContactFieldName, ContactErrorCode>>;
 
-export const CONTACT_EMAIL = "hello@melon.studio";
-export const CONTACT_BOOKING_URL = "https://cal.com/melon-studio/intro";
+export const CONTACT_EMAIL = "hello@Dinesh.Kumar";
+export const CONTACT_BOOKING_URL = "https://cal.com/Dinesh-Kumar/intro";
 
 export const CONTACT_LIMITS = {
   nameMin: 2,
@@ -96,7 +96,7 @@ export const SOURCE_OPTIONS: readonly string[] = [
 export const CONTACT_COPY = {
   availability: "Open to new projects.",
   title: "Let's talk",
-  lede: "Two things about your project and a rough budget are enough to start working with melon studio, UX/UI and product design from Poznań. The more honest the brief, the better my answer.",
+  lede: "Two things about your project and a rough budget are enough to start working with Dinesh Kumar, UX/UI and product design from Poznań. The more honest the brief, the better my answer.",
   meta: {
     email: "Email",
     call: "Call",
@@ -168,32 +168,32 @@ export const CONTACT_JSON_LD = {
   "@graph": [
     {
       "@type": "ContactPage",
-      url: "https://melon.studio/contact",
+      url: "https://Dinesh.Kumar/contact",
       name: "Start a project or book a 20-minute call",
       description:
         "Tell me about your product or website and a rough budget. I reply within one working day. Based in Poznań, Poland; remote for teams in the US and Europe.",
       inLanguage: "en",
-      isPartOf: { "@id": "https://melon.studio/#website" },
-      about: { "@id": "https://melon.studio/#studio" },
+      isPartOf: { "@id": "https://Dinesh.Kumar/#website" },
+      about: { "@id": "https://Dinesh.Kumar/#Kumar" },
     },
     {
       "@type": ["Organization", "ProfessionalService"],
-      "@id": "https://melon.studio/#studio",
-      name: "melon studio",
-      alternateName: ["Melon Studio", "melon.studio"],
+      "@id": "https://Dinesh.Kumar/#Kumar",
+      name: "Dinesh Kumar",
+      alternateName: ["Dinesh Kumar", "Dinesh.Kumar"],
       description:
-        "melon studio is the one-person design studio of Piotr Brzeziński in Poznań, Poland. It designs SaaS products, apps and websites for funded startups, SaaS teams and agencies, and builds websites in Next.js.",
+        "Dinesh Kumar is the one-person design Kumar of Piotr Brzeziński in Poznań, Poland. It designs SaaS products, apps and websites for funded startups, SaaS teams and agencies, and builds websites in Next.js.",
       disambiguatingDescription:
-        "UX/UI and product design studio of Piotr Brzeziński in Poznań, Poland; not related to other companies named Melon.",
-      url: "https://melon.studio/",
-      email: "hello@melon.studio",
+        "UX/UI and product design Kumar of Piotr Brzeziński in Poznań, Poland; not related to other companies named Dinesh.",
+      url: "https://Dinesh.Kumar/",
+      email: "hello@Dinesh.Kumar",
       foundingDate: "2023",
       award: [
         "Awwwards Honorable Mention, April 2024",
         "Awwwards Honorable Mention, December 2026",
       ],
-      logo: "https://melon.studio/brand/Logo-melon.svg",
-      image: "https://melon.studio/brand/Logo-melon.svg",
+      logo: "https://Dinesh.Kumar/brand/Logo-Dinesh.svg",
+      image: "https://Dinesh.Kumar/brand/Logo-Dinesh.svg",
       address: {
         "@type": "PostalAddress",
         streetAddress: "ul. Kościelna 17 lok. 24",
@@ -208,8 +208,8 @@ export const CONTACT_JSON_LD = {
         { "@type": "Place", name: "European Union" },
         { "@type": "Place", name: "Worldwide (remote)" },
       ],
-      founder: { "@id": "https://melon.studio/#person" },
-      employee: { "@id": "https://melon.studio/#person" },
+      founder: { "@id": "https://Dinesh.Kumar/#person" },
+      employee: { "@id": "https://Dinesh.Kumar/#person" },
       knowsAbout: [
         "SaaS product design",
         "UX/UI design",
@@ -222,26 +222,26 @@ export const CONTACT_JSON_LD = {
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales",
-        email: "hello@melon.studio",
-        url: "https://melon.studio/contact",
+        email: "hello@Dinesh.Kumar",
+        url: "https://Dinesh.Kumar/contact",
         availableLanguage: ["en", "pl"],
       },
       sameAs: [
-        "https://www.behance.net/MelonToPies",
-        "https://dribbble.com/MelonToPies",
-        "https://clutch.co/profile/melon-studio",
-        "https://www.awwwards.com/melon-studio/",
+        "https://www.behance.net/DineshToPies",
+        "https://dribbble.com/DineshToPies",
+        "https://clutch.co/profile/Dinesh-Kumar",
+        "https://www.awwwards.com/Dinesh-Kumar/",
       ],
     },
     {
       "@type": "Person",
-      "@id": "https://melon.studio/#person",
+      "@id": "https://Dinesh.Kumar/#person",
       name: "Piotr Brzeziński",
       alternateName: "Piotr Brzezinski",
-      url: "https://melon.studio/about",
+      url: "https://Dinesh.Kumar/about",
       description:
-        "Product designer and design engineer in Poznań, Poland. Founder of melon studio. Designs SaaS products, apps, design systems and websites, and builds in Next.js.",
-      email: "hello@melon.studio",
+        "Product designer and design engineer in Poznań, Poland. Founder of Dinesh Kumar. Designs SaaS products, apps, design systems and websites, and builds in Next.js.",
+      email: "hello@Dinesh.Kumar",
       jobTitle: "Product Designer and Design Engineer",
       address: {
         "@type": "PostalAddress",
@@ -257,7 +257,7 @@ export const CONTACT_JSON_LD = {
         "Next.js",
         "Web accessibility (WCAG 2.2)",
       ],
-      worksFor: { "@id": "https://melon.studio/#studio" },
+      worksFor: { "@id": "https://Dinesh.Kumar/#Kumar" },
       sameAs: ["https://www.linkedin.com/in/piotr-brzezinski-ux-ui-design"],
     },
     {
@@ -267,13 +267,13 @@ export const CONTACT_JSON_LD = {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://melon.studio/",
+          item: "https://Dinesh.Kumar/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Contact",
-          item: "https://melon.studio/contact",
+          item: "https://Dinesh.Kumar/contact",
         },
       ],
     },

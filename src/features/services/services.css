@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Melon Studio Services Page (/services)
+   Dinesh Kumar Services Page (/services)
    Reconstructed faithfully from reference-evidence/04-CSS/stylesheets:
    - 7830d1d1c449.css (.sv-hero, .sv-title, .sv-lead, .sv-price, .sv-more)
    - f7d3b29aba4d.css (.ab-page, .ab-sec, .ab-sv, .ab-tools, .ab-cta)
@@ -236,7 +236,9 @@
 }
 
 .ab-sv__n {
-  transition: color 0.35s var(--appear-ease), opacity 0.35s var(--appear-ease);
+  transition:
+    color 0.35s var(--appear-ease),
+    opacity 0.35s var(--appear-ease);
 }
 
 .ab-sv__sep {
@@ -351,13 +353,27 @@
     opacity: 1;
   }
 
-  .ab-sv:has(.ab-sv__n:first-of-type:hover) .ab-sv__texts li:first-child::before,
-  .ab-sv:has(.ab-sv__n:nth-of-type(2):hover) .ab-sv__texts li:nth-child(2)::before,
-  .ab-sv:has(.ab-sv__n:nth-of-type(3):hover) .ab-sv__texts li:nth-child(3)::before,
-  .ab-sv:has(.ab-sv__n:nth-of-type(4):hover) .ab-sv__texts li:nth-child(4)::before,
-  .ab-sv:has(.ab-sv__n:nth-of-type(5):hover) .ab-sv__texts li:nth-child(5)::before,
-  .ab-sv:has(.ab-sv__n:nth-of-type(6):hover) .ab-sv__texts li:nth-child(6)::before,
-  .ab-sv:has(.ab-sv__n:nth-of-type(7):hover) .ab-sv__texts li:nth-child(7)::before,
+  .ab-sv:has(.ab-sv__n:first-of-type:hover)
+    .ab-sv__texts
+    li:first-child::before,
+  .ab-sv:has(.ab-sv__n:nth-of-type(2):hover)
+    .ab-sv__texts
+    li:nth-child(2)::before,
+  .ab-sv:has(.ab-sv__n:nth-of-type(3):hover)
+    .ab-sv__texts
+    li:nth-child(3)::before,
+  .ab-sv:has(.ab-sv__n:nth-of-type(4):hover)
+    .ab-sv__texts
+    li:nth-child(4)::before,
+  .ab-sv:has(.ab-sv__n:nth-of-type(5):hover)
+    .ab-sv__texts
+    li:nth-child(5)::before,
+  .ab-sv:has(.ab-sv__n:nth-of-type(6):hover)
+    .ab-sv__texts
+    li:nth-child(6)::before,
+  .ab-sv:has(.ab-sv__n:nth-of-type(7):hover)
+    .ab-sv__texts
+    li:nth-child(7)::before,
   .ab-sv__texts li:hover::before {
     transform: scaleX(1);
   }
@@ -405,7 +421,9 @@
 .sv-more__link {
   --u-y: 0.02em;
   --u-h: 2px;
-  transition: color 0.35s var(--appear-ease), opacity 0.35s var(--appear-ease);
+  transition:
+    color 0.35s var(--appear-ease),
+    opacity 0.35s var(--appear-ease);
 }
 
 .sv-more__link:focus-visible {

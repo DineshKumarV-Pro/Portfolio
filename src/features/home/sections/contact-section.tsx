@@ -5,8 +5,8 @@ export function ContactSection() {
     <section className="f-sec f-contact" id="contact" data-tone="black">
       <div className="f-grid">
         <h2 className="sr-only">Contact</h2>
-        <a className="f-contact__mail f-u" href="mailto:hello@melon.studio">
-          hello@melon.studio
+        <a className="f-contact__mail f-u" href="mailto:hello@Dinesh.Kumar">
+          hello@Dinesh.Kumar
         </a>
         <a className="f-showall f-contact__go" href="/contact">
           <span className="f-roll">

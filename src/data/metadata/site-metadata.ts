@@ -1,5 +1,5 @@
 export const SITE_METADATA = {
-  name: "melon studio",
-  url: "https://melon.studio",
+  name: "Dinesh Kumar",
+  url: "https://Dinesh.Kumar",
   locale: "en_US",
 } as const;

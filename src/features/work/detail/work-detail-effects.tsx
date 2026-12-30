@@ -15,11 +15,11 @@ interface WorkDetailEffectsProps {
   isLast: boolean;
 }
 
-const PARENT_ORIGIN_KEY = "melon_work_origin";
-const HANDOFF_DIR_KEY = "melon_work_handoff";
+const PARENT_ORIGIN_KEY = "Dinesh_work_origin";
+const HANDOFF_DIR_KEY = "Dinesh_work_handoff";
 
 /**
- * Exact constants extracted verbatim from Melon Studio's original production
+ * Exact constants extracted verbatim from Dinesh Kumar's original production
  * bundles (d14afb1aa28b1a82-1od7dwny6bffh.js & 5fdf28c9844e15a0-3lv0d3flagadn.js).
  */
 const GEO = {
@@ -110,7 +110,7 @@ function ensureProjectEases() {
 }
 
 /**
- * Exact OKLab <-> sRGB + WCAG contrast math from Melon Studio module 17811
+ * Exact OKLab <-> sRGB + WCAG contrast math from Dinesh Kumar module 17811
  * (d14afb1aa28b1a82-1od7dwny6bffh.js).
  */
 function parseOklchToOklab(str: string): Vec3 {
@@ -217,7 +217,7 @@ interface SpringState {
 const createSpring = (): SpringState => ({ target: 0, value: 0, vel: 0 });
 
 /**
- * Exact sub-stepped spring-damper solver from Melon Studio's original `eQ()`.
+ * Exact sub-stepped spring-damper solver from Dinesh Kumar's original `eQ()`.
  */
 function stepSpring(state: SpringState, dtSec: number) {
   const steps = Math.max(1, Math.ceil(dtSec / 0.002));
@@ -276,7 +276,7 @@ function consumeHandoffDir(): "teaser" | "above" | null {
 }
 
 /**
- * Reconstructed Melon Studio sequential full-screen case study engine:
+ * Reconstructed Dinesh Kumar sequential full-screen case study engine:
  * - Three-zone breathe framing (`top` inset card -> `full` edge-to-edge -> `end` smoothstep teaser scrub)
  * - Exact OKLab perceptual Theme A -> Theme B interpolation (`at: 2vh`, `band: 0.6/0.85vh`, `pace: 0.14/0.06`)
  * - Exact module-41116 entrance & scroll reveal animations (`masked`, `lines`, `rise`, `fig`)

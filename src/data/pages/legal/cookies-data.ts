@@ -19,11 +19,11 @@ export interface CookiesSection {
 }
 
 export const COOKIES_META = {
-  title: "Cookie Policy — melon studio",
+  title: "Cookie Policy — Dinesh Kumar",
   description:
     "This site sets two small cookies of its own, for your cookie choice and your currency, and analytics cookies only if you say yes. Here is the full list.",
-  canonical: "https://melon.studio/cookies",
-  ogImage: "https://melon.studio/cookies/opengraph-image-uqifue?b3ec1014a9b0a8ef",
+  canonical: "https://Dinesh.Kumar/cookies",
+  ogImage: "https://Dinesh.Kumar/cookies/opengraph-image-uqifue?b3ec1014a9b0a8ef",
 } as const;
 
 export const COOKIES_HERO = {
@@ -41,8 +41,8 @@ export const COOKIES_META_ROWS: readonly CookiesMetaRow[] = [
   },
   {
     label: "Questions",
-    value: "hello@melon.studio",
-    href: "mailto:hello@melon.studio",
+    value: "hello@Dinesh.Kumar",
+    href: "mailto:hello@Dinesh.Kumar",
   },
 ];
 

@@ -4,7 +4,7 @@ import { ScrollTrigger } from "@/animations/gsap/config";
 import { useEffect } from "react";
 
 /**
- * Exact port of Melon Studio's original scroll-linked global tone transition
+ * Exact port of Dinesh Kumar's original scroll-linked global tone transition
  * (`f-tone` from reference-evidence/05-JAVASCRIPT/bundles/43afc0d5e047b899-36wl3hzfvsw2e.js).
  *
  * Smoothly crossfades `--f-bg`, `--f-fg`, `--f-fg2` (with automatic WCAG AA 4.5:1

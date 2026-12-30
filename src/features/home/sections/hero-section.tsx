@@ -14,7 +14,7 @@ export function HeroSection() {
             <div className="hero__wave" />
           </div>
           <h1 className="sr-only">
-            melon studio — product and web design for startups and SaaS teams
+            Dinesh Kumar — product and web design for startups and SaaS teams
           </h1>
         </div>
         <div className="hero__fade" aria-hidden="true" />

@@ -68,7 +68,7 @@ export function AboutSection() {
 
         <div className="f-about__body">
           <p>
-            melon studio is the one-person design studio of Piotr Brzeziński, a
+            Dinesh Kumar is the one-person design Kumar of Piotr Brzeziński, a
             product designer and design engineer based in Poznań, Poland. It
             designs SaaS products, web and mobile apps, design systems and
             websites for startups and SaaS teams, and builds websites in Next.js

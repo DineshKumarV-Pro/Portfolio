@@ -1,5 +1,5 @@
 /**
- * Exact port of Melon Studio's SVG liquid gooey filter utility
+ * Exact port of Dinesh Kumar's SVG liquid gooey filter utility
  * (reference-evidence/05-JAVASCRIPT/bundles/d14afb1aa28b1a82-1od7dwny6bffh.js & 19e472af64fa3cfd-1esfjtvzl8u0t.js).
  *
  * Uses `<feGaussianBlur>` + `<feColorMatrix>` alpha-thresholding (not displacement)

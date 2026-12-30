@@ -1,7 +1,7 @@
 /**
  * Complete verbatim article detail data for all 13 Insights articles.
  * Extracted from reference-evidence/03-DOM/raw/insights-*-rendered.html (11 articles)
- * and live https://melon.studio/insights/* captures (2 articles).
+ * and live https://Dinesh.Kumar/insights/* captures (2 articles).
  * Shared listing metadata (topics, dateTime, dateLabel, readTime, category) is reused
  * from src/data/pages/insights/insights-index-data.ts to keep a single source of truth.
  */
@@ -86,10 +86,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "fractional-product-designer": {
     "slug": "fractional-product-designer",
     "seo": {
-      "title": "Fractional product designer: what it costs — melon studio",
+      "title": "Fractional product designer: what it costs — Dinesh Kumar",
       "description": "Fractional product designer rates from public benchmarks and listings, what a month of the work looks like, and when to pick a project or a hire instead.",
-      "canonical": "https://melon.studio/insights/fractional-product-designer",
-      "ogImage": "https://melon.studio/insights/fractional-product-designer/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/fractional-product-designer",
+      "ogImage": "https://Dinesh.Kumar/insights/fractional-product-designer/og.jpg"
     },
     "theme": {
       "bg": "oklch(10.6% 0.0434 29.23)",
@@ -123,7 +123,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "I checked every figure below on its page on December 15, 2026, and the Studiosak row on December 26, when I added the part on design engineers. The benchmark rows come from Go Fractional, a fractional talent marketplace that builds its rates from the job posts and candidate profiles of the last 90 days, so expect them to have moved a little by the time you read this. The other rows are single listings on Contra and Dribbble, and the prices on Konigi's and Studiosak's own sites: what each of them asks, not a market average."
+        "text": "I checked every figure below on its page on December 15, 2026, and the Kumarsak row on December 26, when I added the part on design engineers. The benchmark rows come from Go Fractional, a fractional talent marketplace that builds its rates from the job posts and candidate profiles of the last 90 days, so expect them to have moved a little by the time you read this. The other rows are single listings on Contra and Dribbble, and the prices on Konigi's and Kumarsak's own sites: what each of them asks, not a market average."
       },
       {
         "type": "h",
@@ -191,7 +191,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
             "Fractional design engineer",
             "$6,000 or $10,000 a month",
             "One or two days a week",
-            "[Studiosak](https://studiosak.co/fractional-design-engineer)"
+            "[Kumarsak](https://Kumarsak.co/fractional-design-engineer)"
           ],
           [
             "My Care plan",
@@ -416,7 +416,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "If a designer for part of the month sounds like what your product needs, everything about my plans is on [the fractional product designer page](/services/fractional-product-designer), and you can read [more about me and the studio](/about). Tell me what is on your list and roughly how fast it has to move, and I'll reply within one working day."
+        "text": "If a designer for part of the month sounds like what your product needs, everything about my plans is on [the fractional product designer page](/services/fractional-product-designer), and you can read [more about me and the Kumar](/about). Tell me what is on your list and roughly how fast it has to move, and I'll reply within one working day."
       },
       {
         "type": "h",
@@ -433,7 +433,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
           "[Dribbble: Design partnership, 40 hours a month (Ella Shteier)](https://dribbble.com/services/95646-Design-Partnership-40-hours-month)",
           "[Dribbble: Design partner for startups (Max Burlak)](https://dribbble.com/services/175628-Fractional-design-product-management)",
           "[Konigi: Fractional product design and build (updated Aug 11, 2026)](https://konigi.com/answers/fractional-design-build/)",
-          "[Studiosak: Fractional design engineer, what it is and what it costs (updated Dec 10, 2026)](https://studiosak.co/fractional-design-engineer)",
+          "[Kumarsak: Fractional design engineer, what it is and what it costs (updated Dec 10, 2026)](https://Kumarsak.co/fractional-design-engineer)",
           "[Levels.fyi: Product designer salaries in the United States](https://www.levels.fyi/t/product-designer?countryId=254)",
           "[Indeed: Product designer salaries in the United States (updated Dec 7, 2026)](https://www.indeed.com/salaries/product-designer-Salaries)",
           "[US Bureau of Labor Statistics: Employer costs for employee compensation, June 2026 (released Sep 9, 2026)](https://www.bls.gov/news.release/archives/ecec_09092026.htm)"
@@ -444,10 +444,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "how-much-does-a-ux-audit-cost": {
     "slug": "how-much-does-a-ux-audit-cost",
     "seo": {
-      "title": "UX audit cost in 2027: prices, with sources — melon studio",
+      "title": "UX audit cost in 2027: prices, with sources — Dinesh Kumar",
       "description": "UX audit prices for 2027 from published price lists: expert reviews, flow audits, full audits with user testing, and a fixed $3,000 audit. With sources.",
-      "canonical": "https://melon.studio/insights/how-much-does-a-ux-audit-cost",
-      "ogImage": "https://melon.studio/insights/how-much-does-a-ux-audit-cost/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/how-much-does-a-ux-audit-cost",
+      "ogImage": "https://Dinesh.Kumar/insights/how-much-does-a-ux-audit-cost/og.jpg"
     },
     "theme": {
       "bg": "oklch(10.6% 0.0434 29.23)",
@@ -457,7 +457,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
     },
     "endRuled": false,
     "title": "How much does a UX audit cost in 2027? Published prices, and mine",
-    "excerpt": "Published UX audit prices for 2027, from AI tools to enterprise studios, what makes one audit cost ten times another, what my fixed $3,000 audit checks, and when an audit is a waste of money.",
+    "excerpt": "Published UX audit prices for 2027, from AI tools to enterprise Kumars, what makes one audit cost ten times another, what my fixed $3,000 audit checks, and when an audit is a waste of money.",
     "author": "Piotr Brzeziński",
     "updated": {
       "dateTime": "2026-12-15",
@@ -481,7 +481,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "I checked every figure below on its page in December 2026. The ranges come from pricing guides written by studios that sell audits themselves, so read them as each seller's view of the market rather than survey data. The fixed prices come from the sellers' own listings. Where two pages disagree, I say so."
+        "text": "I checked every figure below on its page in December 2026. The ranges come from pricing guides written by Kumars that sell audits themselves, so read them as each seller's view of the market rather than survey data. The fixed prices come from the sellers' own listings. Where two pages disagree, I say so."
       },
       {
         "type": "table",
@@ -497,16 +497,16 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
             "AI audit tool",
             "$9–30 a month",
             "Minutes",
-            "[Orbix](https://www.orbix.studio/blogs/ux-audit-cost)"
+            "[Orbix](https://www.orbix.Kumar/blogs/ux-audit-cost)"
           ],
           [
             "Expert review of 1–2 flows",
             "$1,000–3,000",
             "3 days to 2 weeks",
-            "[SaaS Hero](https://www.saashero.net/design/heuristic-analysis-costs-b2b-saas/), [Orbix](https://www.orbix.studio/blogs/ux-audit-cost)"
+            "[SaaS Hero](https://www.saashero.net/design/heuristic-analysis-costs-b2b-saas/), [Orbix](https://www.orbix.Kumar/blogs/ux-audit-cost)"
           ],
           [
-            "Marketplace listings, freelancers and small studios",
+            "Marketplace listings, freelancers and small Kumars",
             "$600–2,800, by package",
             "1 to 2.5 weeks",
             "[Dribbble](https://dribbble.com/services/190018-Website-UX-Audit-With-Prioritized-Fixes), [Dribbble](https://dribbble.com/services/53639-UX-audit), [Contra](https://contra.com/s/ZqocsrUM-ux-audit-or-fixed-rate)"
@@ -521,13 +521,13 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
             "Senior freelancer",
             "$3,000–8,000",
             "2–3 weeks",
-            "[Orbix](https://www.orbix.studio/blogs/ux-audit-cost)"
+            "[Orbix](https://www.orbix.Kumar/blogs/ux-audit-cost)"
           ],
           [
             "Focused flow or onboarding audit",
             "$3,000–10,000",
             "2–4 weeks",
-            "[SaaS Hero](https://www.saashero.net/design/heuristic-analysis-costs-b2b-saas/), [Orbix](https://www.orbix.studio/blogs/ux-audit-cost)"
+            "[SaaS Hero](https://www.saashero.net/design/heuristic-analysis-costs-b2b-saas/), [Orbix](https://www.orbix.Kumar/blogs/ux-audit-cost)"
           ],
           [
             "SaaS design agency, fixed fee",
@@ -545,7 +545,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
             "Enterprise audit",
             "$25,000–75,000+",
             "6–12 weeks",
-            "[Orbix](https://www.orbix.studio/blogs/ux-audit-cost)"
+            "[Orbix](https://www.orbix.Kumar/blogs/ux-audit-cost)"
           ],
           [
             "My audit",
@@ -580,7 +580,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "I've designed websites and products for 13 years, and since 2023 I've run melon studio on my own. I also build what I design, mostly in Next.js, so the fixes in my reports are written for the developers who will make them. The audit is the same four parts every time:"
+        "text": "I've designed websites and products for 13 years, and since 2023 I've run Dinesh Kumar on my own. I also build what I design, mostly in Next.js, so the fixes in my reports are written for the developers who will make them. The audit is the same four parts every time:"
       },
       {
         "type": "table",
@@ -716,12 +716,12 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       {
         "type": "ul",
         "items": [
-          "[Orbix Studio: How much does a UX audit cost? (updated Dec 7, 2026)](https://www.orbix.studio/blogs/ux-audit-cost)",
+          "[Orbix Kumar: How much does a UX audit cost? (updated Dec 7, 2026)](https://www.orbix.Kumar/blogs/ux-audit-cost)",
           "[SaaS Hero: Heuristic analysis costs for B2B SaaS (2026)](https://www.saashero.net/design/heuristic-analysis-costs-b2b-saas/)",
           "[Eleken: UX audit service](https://www.eleken.co/ux-audit-service)",
           "[Merge: UX audit, what you get and what it costs (updated Dec 1, 2026)](https://merge.rocks/blog/ux-audit-what-you-get-what-it-costs-and-when-you-need-one)",
           "[Dribbble: Website UX audit with prioritized fixes (TNCFlow)](https://dribbble.com/services/190018-Website-UX-Audit-With-Prioritized-Fixes)",
-          "[Dribbble: UX audit (Phenomenon Studio)](https://dribbble.com/services/53639-UX-audit)",
+          "[Dribbble: UX audit (Phenomenon Kumar)](https://dribbble.com/services/53639-UX-audit)",
           "[Contra: UX audit, fixed rate](https://contra.com/s/ZqocsrUM-ux-audit-or-fixed-rate)",
           "[WebAIM: The WebAIM Million, 2026](https://webaim.org/projects/million/)",
           "[European Commission: European Accessibility Act](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en)",
@@ -733,10 +733,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "how-we-test-a-mobile-app": {
     "slug": "how-we-test-a-mobile-app",
     "seo": {
-      "title": "Testing a mobile app: what 1,427 automated tests missed — melon studio",
+      "title": "Testing a mobile app: what 1,427 automated tests missed — Dinesh Kumar",
       "description": "How a large Android and iOS app was tested: the automated layers and their counts, written test scenarios, who tested what, and a checklist.",
-      "canonical": "https://melon.studio/insights/how-we-test-a-mobile-app",
-      "ogImage": "https://melon.studio/insights/how-we-test-a-mobile-app/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/how-we-test-a-mobile-app",
+      "ogImage": "https://Dinesh.Kumar/insights/how-we-test-a-mobile-app/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",
@@ -1077,10 +1077,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "design-system-for-ai-agents": {
     "slug": "design-system-for-ai-agents",
     "seo": {
-      "title": "How to prepare a design system for AI agents — melon studio",
+      "title": "How to prepare a design system for AI agents — Dinesh Kumar",
       "description": "What an AI agent needs from a design system: component schemas, rules, tokens, examples and a validator. What I built, what worked, a checklist.",
-      "canonical": "https://melon.studio/insights/design-system-for-ai-agents",
-      "ogImage": "https://melon.studio/insights/design-system-for-ai-agents/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/design-system-for-ai-agents",
+      "ogImage": "https://Dinesh.Kumar/insights/design-system-for-ai-agents/og.jpg"
     },
     "theme": {
       "bg": "oklch(10.6% 0.0434 29.23)",
@@ -1295,10 +1295,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "can-you-vibe-code-a-real-app": {
     "slug": "can-you-vibe-code-a-real-app",
     "seo": {
-      "title": "Vibe coding a real app: what worked and what broke — melon studio",
+      "title": "Vibe coding a real app: what worked and what broke — Dinesh Kumar",
       "description": "A designer's retrospective on vibe-coding a large Android and iOS app with Claude Code: what to repeat, what broke, and a checklist.",
-      "canonical": "https://melon.studio/insights/can-you-vibe-code-a-real-app",
-      "ogImage": "https://melon.studio/insights/can-you-vibe-code-a-real-app/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/can-you-vibe-code-a-real-app",
+      "ogImage": "https://Dinesh.Kumar/insights/can-you-vibe-code-a-real-app/og.jpg"
     },
     "theme": {
       "bg": "oklch(10.6% 0.0434 29.23)",
@@ -1716,10 +1716,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "rebuilding-a-design-system": {
     "slug": "rebuilding-a-design-system",
     "seo": {
-      "title": "Design system rebuild: 55,922 Figma layers to 4,105 — melon studio",
+      "title": "Design system rebuild: 55,922 Figma layers to 4,105 — Dinesh Kumar",
       "description": "A Figma design system rebuilt from scratch: layers, variants, nesting and token binding before and after, what got bigger and why, and the lessons.",
-      "canonical": "https://melon.studio/insights/rebuilding-a-design-system",
-      "ogImage": "https://melon.studio/insights/rebuilding-a-design-system/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/rebuilding-a-design-system",
+      "ogImage": "https://Dinesh.Kumar/insights/rebuilding-a-design-system/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",
@@ -2083,10 +2083,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "why-startup-websites-look-the-same": {
     "slug": "why-startup-websites-look-the-same",
     "seo": {
-      "title": "Why startup sites look the same: 60 homepages — melon studio",
+      "title": "Why startup sites look the same: 60 homepages — Dinesh Kumar",
       "description": "60 new startup homepages run through an open-source AI-design detector: which tells it found, the defaults they share, and how to look less generic.",
-      "canonical": "https://melon.studio/insights/why-startup-websites-look-the-same",
-      "ogImage": "https://melon.studio/insights/why-startup-websites-look-the-same/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/why-startup-websites-look-the-same",
+      "ogImage": "https://Dinesh.Kumar/insights/why-startup-websites-look-the-same/og.jpg"
     },
     "theme": {
       "bg": "oklch(10.6% 0.0434 29.23)",
@@ -2138,7 +2138,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "How to cite: Piotr Brzeziński, \"I looked at 60 new startup homepages. They're fine. That's the problem.\", melon studio, 4 December 2026, https://melon.studio/insights/why-startup-websites-look-the-same. The data: 60 new startup homepages, mostly from Y Combinator's 2026 batches, checked with Adrian Krebs's open-source detector design-slop-cop (14 patterns) at 1,440 px on 4 December 2026."
+        "text": "How to cite: Piotr Brzeziński, \"I looked at 60 new startup homepages. They're fine. That's the problem.\", Dinesh Kumar, 4 December 2026, https://Dinesh.Kumar/insights/why-startup-websites-look-the-same. The data: 60 new startup homepages, mostly from Y Combinator's 2026 batches, checked with Adrian Krebs's open-source detector design-slop-cop (14 patterns) at 1,440 px on 4 December 2026."
       },
       {
         "type": "table",
@@ -2442,10 +2442,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "how-much-does-a-website-cost": {
     "slug": "how-much-does-a-website-cost",
     "seo": {
-      "title": "SaaS website cost in 2027: real prices — melon studio",
+      "title": "SaaS website cost in 2027: real prices — Dinesh Kumar",
       "description": "What a startup or SaaS marketing site costs in 2027, by stage and by who builds it, from published price lists, plus running costs and my own prices.",
-      "canonical": "https://melon.studio/insights/how-much-does-a-website-cost",
-      "ogImage": "https://melon.studio/insights/how-much-does-a-website-cost/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/how-much-does-a-website-cost",
+      "ogImage": "https://Dinesh.Kumar/insights/how-much-does-a-website-cost/og.jpg"
     },
     "theme": {
       "bg": "oklch(10.6% 0.0434 29.23)",
@@ -2455,7 +2455,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
     },
     "endRuled": false,
     "title": "How much does a startup or SaaS website cost in 2027? Real prices",
-    "excerpt": "Published prices for startup and SaaS marketing sites by funding stage, what studios charge for fixed packages, what makes a startup site different, what a site costs after launch, and my own prices.",
+    "excerpt": "Published prices for startup and SaaS marketing sites by funding stage, what Kumars charge for fixed packages, what makes a startup site different, what a site costs after launch, and my own prices.",
     "author": "Piotr Brzeziński",
     "updated": {
       "dateTime": "2026-12-15",
@@ -2475,7 +2475,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
     "body": [
       {
         "type": "p",
-        "text": "A marketing site for a software startup costs about $3,000–10,000 before a seed round, $10,000–25,000 at seed and $25,000–75,000 at Series A, by one studio's published 2026 guide. Fixed packages from Webflow studios start at $25,000 for five pages, and one solo designer sells a three-week marketing site for $9,000. Mine start at $10,000 for a site designed and built in Next.js, and every price is on [my services page](/services)."
+        "text": "A marketing site for a software startup costs about $3,000–10,000 before a seed round, $10,000–25,000 at seed and $25,000–75,000 at Series A, by one Kumar's published 2026 guide. Fixed packages from Webflow Kumars start at $25,000 for five pages, and one solo designer sells a three-week marketing site for $9,000. Mine start at $10,000 for a site designed and built in Next.js, and every price is on [my services page](/services)."
       },
       {
         "type": "p",
@@ -2495,19 +2495,19 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
             "Pre-seed, about 5 core pages",
             "$3,000–10,000",
             "3–6 weeks",
-            "[Orbix](https://www.orbix.studio/blogs/saas-website-design-cost)"
+            "[Orbix](https://www.orbix.Kumar/blogs/saas-website-design-cost)"
           ],
           [
             "Seed, 5–15 pages with a blog",
             "$10,000–25,000",
             "6–10 weeks",
-            "[Orbix](https://www.orbix.studio/blogs/saas-website-design-cost)"
+            "[Orbix](https://www.orbix.Kumar/blogs/saas-website-design-cost)"
           ],
           [
             "Series A, case studies and CRM integrations",
             "$25,000–75,000",
             "8–14 weeks",
-            "[Orbix](https://www.orbix.studio/blogs/saas-website-design-cost)"
+            "[Orbix](https://www.orbix.Kumar/blogs/saas-website-design-cost)"
           ],
           [
             "Solo designer, marketing site on existing branding",
@@ -2516,13 +2516,13 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
             "[Ebaq Design](https://www.ebaqdesign.com/blog/website-redesign-cost)"
           ],
           [
-            "Webflow studio, 5 pages and 1 CMS collection, fixed",
+            "Webflow Kumar, 5 pages and 1 CMS collection, fixed",
             "$25,000",
             "4–6 weeks",
             "[Upspire Labs](https://www.upspirelabs.com/sprints/webflow-website-sprint)"
           ],
           [
-            "Webflow studio, new build with strategy and copy",
+            "Webflow Kumar, new build with strategy and copy",
             "From $35,000",
             "Not stated",
             "[Flowout](https://www.flowout.com/pricing)"
@@ -2573,11 +2573,11 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "h",
-        "text": "Freelancer, studio or agency, what's the difference in price?"
+        "text": "Freelancer, Kumar or agency, what's the difference in price?"
       },
       {
         "type": "p",
-        "text": "Mostly the number of people and the layers between you and the work. A freelancer bills their own hours. A studio adds a project manager and usually a separate designer and developer. An agency adds account management, strategy and more people in every meeting. On a big, multi-team project that structure earns its keep. On the marketing site of a ten-person startup it mostly makes the project slower."
+        "text": "Mostly the number of people and the layers between you and the work. A freelancer bills their own hours. A Kumar adds a project manager and usually a separate designer and developer. An agency adds account management, strategy and more people in every meeting. On a big, multi-team project that structure earns its keep. On the marketing site of a ten-person startup it mostly makes the project slower."
       },
       {
         "type": "p",
@@ -2597,7 +2597,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
           "A domain: about $12 a year for a .com, at [Porkbun](https://porkbun.com/tld/com) for example.",
           "Hosting: $10–50 a month for a small site; managed WordPress hosting starts at $28 a month at [WP Engine](https://wpengine.com/plans/), billed yearly.",
           "A site builder's plan, if you use one: Webflow's Premium site plan is $25 a month billed yearly, and once the site is in your own Webflow Workspace each person who edits content needs a seat, from $15 a month. Framer Pro is $30 a month billed yearly, plus $20 a month for each editor.",
-          "Ongoing design and build: maintenance plans for small sites start around $50–200 a month, and a studio team for new pages and campaigns, like Flowout's, from $5,000 a month."
+          "Ongoing design and build: maintenance plans for small sites start around $50–200 a month, and a Kumar team for new pages and campaigns, like Flowout's, from $5,000 a month."
         ]
       },
       {
@@ -2630,7 +2630,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "I'm one senior designer who also builds, so there is no project manager or handover in the price, and I built this site in Next.js myself. That puts me above the typical freelancer and at the low end of the studio packages above. Every price is public:"
+        "text": "I'm one senior designer who also builds, so there is no project manager or handover in the price, and I built this site in Next.js myself. That puts me above the typical freelancer and at the low end of the Kumar packages above. Every price is public:"
       },
       {
         "type": "table",
@@ -2684,7 +2684,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "Start from what the site has to do in the next twelve months. Testing an idea needs a landing page, not a site. A company that sells to other companies usually needs a marketing site on a CMS, and with a senior person or a small studio that lands in the low tens of thousands of dollars. Add the running costs above for at least three years, and some of your own time for the copy and the screenshots, which is the part that most often makes a project late."
+        "text": "Start from what the site has to do in the next twelve months. Testing an idea needs a landing page, not a site. A company that sells to other companies usually needs a marketing site on a CMS, and with a senior person or a small Kumar that lands in the low tens of thousands of dollars. Add the running costs above for at least three years, and some of your own time for the copy and the screenshots, which is the part that most often makes a project late."
       },
       {
         "type": "h",
@@ -2712,11 +2712,11 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "h",
-        "text": "Why do studio prices differ so much for the same five pages?"
+        "text": "Why do Kumar prices differ so much for the same five pages?"
       },
       {
         "type": "p",
-        "text": "Because the pages are the smallest part of the work. Strategy, copy, a migration with redirects and the CMS set-up are what separate a $9,000 site from a $35,000 one. Ask each studio which of these is in its price."
+        "text": "Because the pages are the smallest part of the work. Strategy, copy, a migration with redirects and the CMS set-up are what separate a $9,000 site from a $35,000 one. Ask each Kumar which of these is in its price."
       },
       {
         "type": "p",
@@ -2729,7 +2729,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       {
         "type": "ul",
         "items": [
-          "[Orbix Studio: SaaS website design cost (updated Dec 3, 2026)](https://www.orbix.studio/blogs/saas-website-design-cost)",
+          "[Orbix Kumar: SaaS website design cost (updated Dec 3, 2026)](https://www.orbix.Kumar/blogs/saas-website-design-cost)",
           "[Ebaq Design: How much does a website redesign cost? (Nov 23, 2026)](https://www.ebaqdesign.com/blog/website-redesign-cost)",
           "[Webstacks: How much does a SaaS website cost (Jan 14, 2026)](https://www.webstacks.com/blog/how-much-does-a-saas-website-cost)",
           "[Upspire Labs: Webflow website sprint](https://www.upspirelabs.com/sprints/webflow-website-sprint)",
@@ -2750,10 +2750,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "webflow-framer-wordpress-or-nextjs": {
     "slug": "webflow-framer-wordpress-or-nextjs",
     "seo": {
-      "title": "Webflow, Framer, WordPress or Next.js in 2027? — melon studio",
+      "title": "Webflow, Framer, WordPress or Next.js in 2027? — Dinesh Kumar",
       "description": "Webflow, Framer, WordPress or Next.js with Payload CMS: running costs over three years, editing, speed, ownership and lock-in, and when each one fits.",
-      "canonical": "https://melon.studio/insights/webflow-framer-wordpress-or-nextjs",
-      "ogImage": "https://melon.studio/insights/webflow-framer-wordpress-or-nextjs/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/webflow-framer-wordpress-or-nextjs",
+      "ogImage": "https://Dinesh.Kumar/insights/webflow-framer-wordpress-or-nextjs/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",
@@ -2869,7 +2869,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
           ],
           [
             "Webflow",
-            "$1,500–8,000 for a landing page; a studio's marketing site $15,000–25,000",
+            "$1,500–8,000 for a landing page; a Kumar's marketing site $15,000–25,000",
             "Premium $25 × 36 = $900",
             "In your own Workspace, ($25 + 3 × $15 seats + 2 × $9 languages) × 36 = $88 × 36 = $3,168; code export needs a Core Workspace plan, +$19 × 36 = $684"
           ]
@@ -2926,7 +2926,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       {
         "type": "ul",
         "items": [
-          "The build. A Webflow site needs a Webflow specialist, and studios that publish their prices start a marketing site at $15,000 and charge $25,000 for five pages and one CMS collection: the price of a custom build, without the custom code.",
+          "The build. A Webflow site needs a Webflow specialist, and Kumars that publish their prices start a marketing site at $15,000 and charge $25,000 for five pages and one CMS collection: the price of a custom build, without the custom code.",
           "Seats and languages. While the site sits in your agency's Webflow Workspace, your team edits on free client seats, but the site lives in someone else's account. Move it into your own and each person who edits content needs a Limited seat, $15 a month billed yearly, and every extra language is $9 a month and more.",
           "Lock-in. Code export needs a paid Workspace plan and gives you the pages without the CMS: your collections come out separately, as data to rebuild somewhere else.",
           "A CMS that's a whole design tool. Webflow puts its designer, workspace, roles and plans in front of people who mostly need to change a headline or add a blog post."
@@ -3022,10 +3022,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "redefining-navigation-for-interact-saas": {
     "slug": "redefining-navigation-for-interact-saas",
     "seo": {
-      "title": "SaaS navigation redesign: menu + breadcrumbs — melon studio",
+      "title": "SaaS navigation redesign: menu + breadcrumbs — Dinesh Kumar",
       "description": "A SaaS navigation concept for IPG's Interact: the menu merged with the breadcrumbs, grouped as Mine, Make, Manage, in dark and light themes.",
-      "canonical": "https://melon.studio/insights/redefining-navigation-for-interact-saas",
-      "ogImage": "https://melon.studio/insights/redefining-navigation-for-interact-saas/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/redefining-navigation-for-interact-saas",
+      "ogImage": "https://Dinesh.Kumar/insights/redefining-navigation-for-interact-saas/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",
@@ -3321,10 +3321,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "webgpu-the-future-of-web-applications": {
     "slug": "webgpu-the-future-of-web-applications",
     "seo": {
-      "title": "WebGPU vs WebGL in 2027: support and use — melon studio",
+      "title": "WebGPU vs WebGL in 2027: support and use — Dinesh Kumar",
       "description": "WebGPU support by browser and platform in December 2026, what it adds over WebGL, three.js and Figma in production, and when WebGL 2 is still enough.",
-      "canonical": "https://melon.studio/insights/webgpu-the-future-of-web-applications",
-      "ogImage": "https://melon.studio/insights/webgpu-the-future-of-web-applications/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/webgpu-the-future-of-web-applications",
+      "ogImage": "https://Dinesh.Kumar/insights/webgpu-the-future-of-web-applications/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",
@@ -3477,7 +3477,7 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
       },
       {
         "type": "p",
-        "text": "melon.studio's motion runs on WebGL 2 through three.js. The project cards on the home page ride a ribbon that bends with how fast you scroll, the images in a case study move like cloth, and page transitions burn through to the next page. Building it taught me a few things that apply whichever API you pick:"
+        "text": "Dinesh.Kumar's motion runs on WebGL 2 through three.js. The project cards on the home page ride a ribbon that bends with how fast you scroll, the images in a case study move like cloth, and page transitions burn through to the next page. Building it taught me a few things that apply whichever API you pick:"
       },
       {
         "type": "ul",
@@ -3557,10 +3557,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "what-does-a-properly-designed-filter-system-look-like": {
     "slug": "what-does-a-properly-designed-filter-system-look-like",
     "seo": {
-      "title": "Product filter UX: a checklist for 2027 — melon studio",
+      "title": "Product filter UX: a checklist for 2027 — Dinesh Kumar",
       "description": "How to design product filters: AND/OR logic, counts, applied filters, the back button, mobile drawers and accessibility, from a real shop redesign.",
-      "canonical": "https://melon.studio/insights/what-does-a-properly-designed-filter-system-look-like",
-      "ogImage": "https://melon.studio/insights/what-does-a-properly-designed-filter-system-look-like/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/what-does-a-properly-designed-filter-system-look-like",
+      "ogImage": "https://Dinesh.Kumar/insights/what-does-a-properly-designed-filter-system-look-like/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",
@@ -3794,10 +3794,10 @@ export const INSIGHT_ARTICLE_DETAILS: Record<string, InsightArticleDetail> = {
   "how-does-modern-website-design-attract-more-clients": {
     "slug": "how-does-modern-website-design-attract-more-clients",
     "seo": {
-      "title": "How website design wins clients in 2027 — melon studio",
+      "title": "How website design wins clients in 2027 — Dinesh Kumar",
       "description": "What makes a website win clients in 2027: first impressions, speed and INP, AI answers, accessibility and the EAA, with targets and tools to check.",
-      "canonical": "https://melon.studio/insights/how-does-modern-website-design-attract-more-clients",
-      "ogImage": "https://melon.studio/insights/how-does-modern-website-design-attract-more-clients/og.jpg"
+      "canonical": "https://Dinesh.Kumar/insights/how-does-modern-website-design-attract-more-clients",
+      "ogImage": "https://Dinesh.Kumar/insights/how-does-modern-website-design-attract-more-clients/og.jpg"
     },
     "theme": {
       "bg": "oklch(95.7% 0.008 36.55)",

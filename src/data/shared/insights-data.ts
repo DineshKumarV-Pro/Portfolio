@@ -34,7 +34,7 @@ export const INSIGHT_POSTS: readonly InsightPost[] = [
     dateLabel: "15 Dec 2026",
     title: "How much does a UX audit cost in 2027? Published prices, and mine",
     excerpt:
-      "Published UX audit prices for 2027, from AI tools to enterprise studios, what makes one audit cost ten times another, what my fixed $3,000 audit checks, and when an audit is a waste of money.",
+      "Published UX audit prices for 2027, from AI tools to enterprise Kumars, what makes one audit cost ten times another, what my fixed $3,000 audit checks, and when an audit is a waste of money.",
     category: "Pricing",
     readTime: "8 min read",
     href: "/insights/how-much-does-a-ux-audit-cost",

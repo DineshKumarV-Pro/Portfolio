@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Melon Studio Header & Mobile Navigation Overlay
+   Dinesh Kumar Header & Mobile Navigation Overlay
    Reconstructed faithfully from reference-evidence/04-CSS/stylesheets:
    - a9184a9f7be1.css (.topbar, .topbar-ink, .ew-bar, .bl-bar, .burger)
    - 459bd37f0323.css (.mn mobile menu overlay)
@@ -90,10 +90,10 @@ html.f-solid .topbar.is-blend::before {
   width: 100%;
   height: var(--atf-hero);
   pointer-events: none;
-  -webkit-mask: url(/brand/dinesh-ink.svg) 0 calc(var(--wm-offset) + var(--hero-y, 0px)) /
-    100% auto no-repeat;
-  mask: url(/brand/dinesh-ink.svg) 0 calc(var(--wm-offset) + var(--hero-y, 0px)) / 100% auto
-    no-repeat;
+  -webkit-mask: url(/brand/dinesh-ink.svg) 0
+    calc(var(--wm-offset) + var(--hero-y, 0px)) / 100% auto no-repeat;
+  mask: url(/brand/dinesh-ink.svg) 0
+    calc(var(--wm-offset) + var(--hero-y, 0px)) / 100% auto no-repeat;
   position: absolute;
   top: 0;
   left: 0;
@@ -322,7 +322,9 @@ sup.count {
 }
 
 /* Entrance reveal clipping while GSAP animates nav items in */
-html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav .f-u, .burger) {
+html.motion:has(#hero)
+  .topbar:not(.f-nav-done)
+  :is(.topbar__logo, .topbar__nav .f-u, .burger) {
   overflow: clip;
 }
 
@@ -354,7 +356,8 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
   }
 
   .topbar-ink {
-    -webkit-mask-position: -5vw calc(var(--wm-offset) + 58px + var(--hero-y, 0px));
+    -webkit-mask-position: -5vw
+      calc(var(--wm-offset) + 58px + var(--hero-y, 0px));
     mask-position: -5vw calc(var(--wm-offset) + 58px + var(--hero-y, 0px));
     -webkit-mask-size: 110vw;
     mask-size: 110vw;
@@ -428,7 +431,9 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
 
   .burger__line {
     height: 1.5px;
-    transition: rotate 0.32s var(--ease-ui), translate 0.32s var(--ease-ui) 0.16s;
+    transition:
+      rotate 0.32s var(--ease-ui),
+      translate 0.32s var(--ease-ui) 0.16s;
     background: currentColor;
     border-radius: 1px;
     position: absolute;
@@ -446,7 +451,9 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
   }
 
   .burger[aria-expanded="true"] .burger__line {
-    transition: translate 0.24s var(--ease-ui), rotate 0.42s var(--ease-ui) 0.14s;
+    transition:
+      translate 0.24s var(--ease-ui),
+      rotate 0.42s var(--ease-ui) 0.14s;
     translate: 0;
   }
 
@@ -515,7 +522,8 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
 
 .mn__ground {
   z-index: -1;
-  background: var(--black) url(/brand/hero-still-800.webp) 50% 0 / cover no-repeat;
+  background: var(--black) url(/brand/hero-still-800.webp) 50% 0 / cover
+    no-repeat;
   position: absolute;
   inset: 0;
 }
@@ -607,7 +615,8 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
 }
 
 .mn.is-open .mn__k {
-  animation: mn-flash 0.16s steps(1, end) calc(var(--d) + 0.3s + var(--j) * 45ms);
+  animation: mn-flash 0.16s steps(1, end)
+    calc(var(--d) + 0.3s + var(--j) * 45ms);
 }
 
 .mn.is-open .mn__b {
@@ -635,7 +644,9 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
 .mn__foot {
   font-size: var(--fs-small);
   opacity: 0;
-  transition: opacity 0.2s var(--ease-ui), translate 0.2s var(--ease-ui);
+  transition:
+    opacity 0.2s var(--ease-ui),
+    translate 0.2s var(--ease-ui);
   justify-items: start;
   gap: 2px;
   margin-top: clamp(28px, 6svh, 56px);
@@ -646,7 +657,8 @@ html.motion:has(#hero) .topbar:not(.f-nav-done) :is(.topbar__logo, .topbar__nav 
 
 .mn.is-open .mn__foot {
   opacity: 1;
-  transition: opacity 0.6s var(--ease-ui) 0.55s,
+  transition:
+    opacity 0.6s var(--ease-ui) 0.55s,
     translate 0.8s var(--mn-ease-in) 0.55s;
   translate: 0;
 }
@@ -709,7 +721,8 @@ html.menu-open .ck {
   }
 
   .mn :is(.mn__wipe, .mn__body, .mn__word, .mn__foot),
-  .mn:is(.is-open, .is-closing) :is(.mn__wipe, .mn__body, .mn__word, .mn__foot) {
+  .mn:is(.is-open, .is-closing)
+    :is(.mn__wipe, .mn__body, .mn__word, .mn__foot) {
     opacity: 1;
     transition: none;
     translate: none;

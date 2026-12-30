@@ -58,7 +58,7 @@ function EndArrow() {
 
 /**
  * Parses markdown-style inline links `[label](href)` produced by the original
- * Melon Studio bundle's `g.Z` formatter, rendering internal links via Next Link
+ * Dinesh Kumar bundle's `g.Z` formatter, rendering internal links via Next Link
  * and external links with safe target/rel attributes.
  */
 function RichText({

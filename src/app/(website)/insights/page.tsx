@@ -3,14 +3,14 @@ import { SITE_METADATA } from "@/data/metadata/site-metadata";
 import { InsightsPageView } from "@/features/insights";
 
 export const metadata: Metadata = {
-  title: "Product design, design systems & AI notes — melon studio",
+  title: "Product design, design systems & AI notes — Dinesh Kumar",
   description:
     "Pricing guides, stack comparisons, original data on startup websites, and notes on design systems and AI agents, by Piotr Brzeziński.",
   alternates: {
     canonical: `${SITE_METADATA.url}/insights`,
   },
   openGraph: {
-    title: "Product design, design systems & AI notes — melon studio",
+    title: "Product design, design systems & AI notes — Dinesh Kumar",
     description:
       "Pricing guides, stack comparisons, original data on startup websites, and notes on design systems and AI agents, by Piotr Brzeziński.",
     url: `${SITE_METADATA.url}/insights`,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Product design, design systems & AI notes — melon studio",
+    title: "Product design, design systems & AI notes — Dinesh Kumar",
     description:
       "Pricing guides, stack comparisons, original data on startup websites, and notes on design systems and AI agents, by Piotr Brzeziński.",
   },

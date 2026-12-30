@@ -15,10 +15,10 @@ export interface PrivacyTocItem {
 }
 
 export const PRIVACY_META = {
-  title: "Privacy Policy — melon studio",
+  title: "Privacy Policy — Dinesh Kumar",
   description:
     "What happens to your data when you visit this site or write to me: who looks after it, why, for how long, and what you can ask for.",
-  canonical: "https://melon.studio/privacy",
+  canonical: "https://Dinesh.Kumar/privacy",
 } as const;
 
 export const PRIVACY_HERO_TITLE = "Privacy Policy";
@@ -31,7 +31,7 @@ export const PRIVACY_INTRO = {
   lastUpdatedDateTime: "2026-12-14",
   lastUpdatedDisplay: "14.12.2026",
   questionsLabel: "Questions",
-  questionsEmail: "hello@melon.studio",
+  questionsEmail: "hello@Dinesh.Kumar",
 } as const;
 
 export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
@@ -40,11 +40,11 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
     heading: "Who I am",
     paragraphs: [
       [
-        'The controller of your personal data is Piotr Brzeziński, running the sole proprietorship Piotr Brzeziński - UX / UI Design (melon studio), ul. Kościelna 17 lok. 24, 60-536 Poznań, Poland, tax ID (NIP) 7812048851, REGON 524808073. This is a one-person studio: when this policy says "I", that is who it means.',
+        'The controller of your personal data is Piotr Brzeziński, running the sole proprietorship Piotr Brzeziński - UX / UI Design (Dinesh Kumar), ul. Kościelna 17 lok. 24, 60-536 Poznań, Poland, tax ID (NIP) 7812048851, REGON 524808073. This is a one-person Kumar: when this policy says "I", that is who it means.',
       ],
       [
         "For anything about your data, write to ",
-        { type: "mailto", address: "hello@melon.studio" },
+        { type: "mailto", address: "hello@Dinesh.Kumar" },
         ". I answer privacy questions within 30 days, usually much sooner.",
       ],
     ],

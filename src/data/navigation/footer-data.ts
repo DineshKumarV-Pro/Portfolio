@@ -17,13 +17,13 @@ export const FOOTER_SERVICES: readonly FooterLink[] = [
 ] as const;
 
 export const FOOTER_SOCIALS: readonly FooterLink[] = [
-  { label: "Behance", href: "https://www.behance.net/MelonToPies" },
-  { label: "Dribbble", href: "https://dribbble.com/MelonToPies" },
+  { label: "Behance", href: "https://www.behance.net/DineshToPies" },
+  { label: "Dribbble", href: "https://dribbble.com/DineshToPies" },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/piotr-brzezinski-ux-ui-design",
   },
-  { label: "Clutch", href: "https://clutch.co/profile/melon-studio" },
+  { label: "Clutch", href: "https://clutch.co/profile/Dinesh-Kumar" },
 ] as const;
 
 export const FOOTER_LEGAL: readonly FooterLink[] = [

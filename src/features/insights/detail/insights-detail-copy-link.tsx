@@ -7,7 +7,7 @@ const COPIED_LABEL = "Link copied";
 const FAILED_LABEL = "Copy failed";
 
 /**
- * Exact copy-link button reconstructed from Melon Studio bundle module 44196
+ * Exact copy-link button reconstructed from Dinesh Kumar bundle module 44196
  * (43afc0d5e047b899-36wl3hzfvsw2e.js).
  */
 export function InsightsCopyLink() {

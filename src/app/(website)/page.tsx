@@ -13,14 +13,14 @@ import {
 } from "@/features/home";
 
 export const metadata: Metadata = {
-  title: "melon studio — UX/UI, product design & websites",
+  title: "Dinesh Kumar — UX/UI, product design & websites",
   description:
     "I design and build websites and digital products. SaaS products, design systems and Next.js websites for teams in the US and Europe.",
   alternates: {
     canonical: SITE_METADATA.url,
   },
   openGraph: {
-    title: "melon studio — UX/UI, product design & websites",
+    title: "Dinesh Kumar — UX/UI, product design & websites",
     description:
       "I design and build websites and digital products. SaaS products, design systems and Next.js websites for teams in the US and Europe.",
     url: SITE_METADATA.url,
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "melon studio — UX/UI, product design & websites",
+    title: "Dinesh Kumar — UX/UI, product design & websites",
     description:
       "I design and build websites and digital products. SaaS products, design systems and Next.js websites for teams in the US and Europe.",
   },

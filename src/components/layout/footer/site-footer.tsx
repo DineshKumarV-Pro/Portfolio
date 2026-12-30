@@ -135,7 +135,7 @@ export function SiteFooter() {
         <p className="f-foot__where">
           <LiveClock cityLabel="Poznań, Poland" />
         </p>
-        <p className="f-foot__copy">© 2026 melon studio</p>
+        <p className="f-foot__copy">© 2026 Dinesh Kumar</p>
         <nav className="f-foot__legal" aria-label="Legal">
           <ul>
             {FOOTER_LEGAL.map((item) => (

@@ -146,6 +146,6 @@ export const SERVICES_ITEM_LIST_JSON_LD = {
     "@type": "ListItem",
     position: index + 1,
     name: item.title,
-    url: `https://melon.studio${item.href}`,
+    url: `https://Dinesh.Kumar${item.href}`,
   })),
 } as const;

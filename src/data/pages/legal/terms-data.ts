@@ -24,11 +24,11 @@ export interface TermsSection {
 }
 
 export const TERMS_META = {
-  title: "Terms of Use — melon studio",
+  title: "Terms of Use — Dinesh Kumar",
   description:
     "The rules for using this website and its contact form. Short, because the site is short: you read, and if you like, you write to me.",
-  canonical: "https://melon.studio/terms",
-  ogImage: "https://melon.studio/terms/opengraph-image-1yqfse?6b0ada26488de454",
+  canonical: "https://Dinesh.Kumar/terms",
+  ogImage: "https://Dinesh.Kumar/terms/opengraph-image-1yqfse?6b0ada26488de454",
 } as const;
 
 export const TERMS_HERO = {
@@ -45,8 +45,8 @@ export const TERMS_META_ROWS: readonly TermsMetaRow[] = [
   },
   {
     label: "Questions",
-    value: "hello@melon.studio",
-    href: "mailto:hello@melon.studio",
+    value: "hello@Dinesh.Kumar",
+    href: "mailto:hello@Dinesh.Kumar",
   },
 ];
 
@@ -68,11 +68,11 @@ export const TERMS_SECTIONS: readonly TermsSection[] = [
     paragraphs: [
       [
         {
-          text: "This website and its electronic services are provided by Piotr Brzeziński, running the sole proprietorship Piotr Brzeziński - UX / UI Design (melon studio), ul. Kościelna 17 lok. 24, 60-536 Poznań, Poland, tax ID (NIP) 7812048851, REGON 524808073, email ",
+          text: "This website and its electronic services are provided by Piotr Brzeziński, running the sole proprietorship Piotr Brzeziński - UX / UI Design (Dinesh Kumar), ul. Kościelna 17 lok. 24, 60-536 Poznań, Poland, tax ID (NIP) 7812048851, REGON 524808073, email ",
         },
         {
-          text: "hello@melon.studio",
-          href: "mailto:hello@melon.studio",
+          text: "hello@Dinesh.Kumar",
+          href: "mailto:hello@Dinesh.Kumar",
           className: "f-u dc-mail",
         },
         {
@@ -147,8 +147,8 @@ export const TERMS_SECTIONS: readonly TermsSection[] = [
           text: "If something on the site doesn't work as it should, write to ",
         },
         {
-          text: "hello@melon.studio",
-          href: "mailto:hello@melon.studio",
+          text: "hello@Dinesh.Kumar",
+          href: "mailto:hello@Dinesh.Kumar",
           className: "f-u dc-mail",
         },
         {

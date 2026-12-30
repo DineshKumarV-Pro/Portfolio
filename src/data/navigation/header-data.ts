@@ -22,7 +22,7 @@ export const HEADER_COPY: HeaderConfig = {
   navAriaLabel: "Main",
   menuButtonLabel: "Menu",
   availability: "Open to new projects.",
-  email: "hello@melon.studio",
+  email: "hello@Dinesh.Kumar",
   items: [
     { label: "work", href: "/work", count: 7 },
     { label: "services", href: "/services", count: 7 },

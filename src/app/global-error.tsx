@@ -38,7 +38,7 @@ export default function GlobalError({
               letterSpacing: "-0.01em",
             }}
           >
-            melon studio
+            Dinesh Kumar
           </span>
           <span
             style={{
@@ -162,7 +162,7 @@ export default function GlobalError({
             color: "rgba(246, 239, 237, 0.55)",
           }}
         >
-          © 2026 melon studio
+          © 2026 Dinesh Kumar
         </footer>
       </body>
     </html>
