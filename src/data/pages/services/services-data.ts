@@ -17,7 +17,7 @@ export interface ServiceItem {
 
 export interface AudienceLink {
   label: string;
-  href: string;
+  href?: string;
 }
 
 /**
@@ -133,8 +133,8 @@ export const SERVICES_ITEMS: readonly ServiceItem[] = [
 ] as const;
 
 export const SERVICES_AUDIENCES: readonly AudienceLink[] = [
-  { label: "Funded startups", href: "/for/funded-startups" },
-  { label: "US companies", href: "/for/us-companies" },
+  { label: "Funded startups" },
+  { label: "US companies" },
 ] as const;
 
 export const SERVICES_ITEM_LIST_JSON_LD = {

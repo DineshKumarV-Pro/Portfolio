@@ -133,10 +133,14 @@ export function ServicesPageView() {
             </h2>
             <ul className="ab-tools sv-more__list">
               {SERVICES_AUDIENCES.map((audience) => (
-                <li key={audience.href} data-pr="el">
-                  <Link className="sv-more__link f-u" href={audience.href}>
-                    {audience.label}
-                  </Link>
+                <li key={audience.label} data-pr="el">
+                  {audience.href ? (
+                    <Link className="sv-more__link f-u" href={audience.href}>
+                      {audience.label}
+                    </Link>
+                  ) : (
+                    <span className="sv-more__link">{audience.label}</span>
+                  )}
                 </li>
               ))}
             </ul>
